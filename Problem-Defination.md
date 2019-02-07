@@ -1,9 +1,8 @@
 ## Designers:-
-•	Kausthuba C
- •	Sneha.G. Kurdekar
- •	Dhanush.S.Patankar
-
-
+1. Nandita Malakar
+2. Nidhi Kumari
+3. Nihar
+4. Prajwal
 
 
 ## Questions asked to clients for arriving at objectives, functions and constraints
