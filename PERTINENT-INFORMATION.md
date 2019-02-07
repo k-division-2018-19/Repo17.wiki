@@ -1,17 +1,17 @@
 # GAME MACHINE
 
 ## Introduction
-### The nature of the games sparked competition among players, who could record their high scores … and were determined to mark their space at the top of the list.
+### The nature the games sparked competition among players, who could record their high scores … and were determined to mark their space at the top of the list.
 
 The first recognized example of a game machine was unveiled by Dr. Edward Uhler Condon at the New York World’s Fair in 1940. The game, based on the ancient mathematical game of Nim, was played by about 50,000 people during the six months it was on display, with the computer reportedly winning more than 90 percent of the games.
 
 However, the first game system designed for commercial home use did not emerge until nearly three decades later, when Ralph Baer and his team released his prototype, the “Brown Box,” in 1967.
 
 ## Gaming machine.
-Gaming machines were being introduced in the man kind mainly for maintaining healthy environment. The different types of gaming machines proved to be very helpful in making them stress free and healthy in their regular busy mode of life. There were many mental and physical efforts in establishing and developing the games which serve many purposes to make someone very active. There are certain examples of some gaming machines listed below:
+Gaming machines were being introduced in the man kind mainly for entertaining purpose  . The different types of gaming machines proved to be very helpful in making them stress free and healthy in their regular busy mode of life. There were many mental and physical efforts in establishing and developing the games which serve many purposes to make someone very active. There are certain examples of some gaming machines listed below:
   
 
-1. Arduino Controlled Pinball Machine:
+## 1. Arduino Controlled Pinball Machine:
 Arduino Controlled Pinball Machine
 
 Building an Arduino controlled pinball machine required a combination of woodworking, mechanical, electronic and programming skills. It took about six months of part time effort to create and was the most complicated thing I’ve ever built. This is mainly because I was unable to find much information on how to build a pinball machine.
@@ -31,12 +31,10 @@ This document will provide a description of how this machine was built. I will t
 |1.|case|mechanical support for the system|javascript:openLightBox('bD10', 0);|
 |2.|Ball Shooter or Plunger|shoots the pinball|http://www.marcospecialties.com/pinball-parts/B-12445|
 
-2. Wooden Chess Board with Piece Recognition
+ ## 2. Wooden Chess Board with Piece Recognition
 This site describes a fully working chess computer that recognises piece positions using reed switches and signals its move using a LED on each square. https://www.youtube.com/watch?v=f4WUa8H0cPo,It runs from an Arduino which controls the board, connected to a Raspberry PI which runs the chess engine Stockfish and a chess rules library called Chessboard. It is completely self contained, just plug it in, press the green button and you are playing.
  
 |SL. No | COMPONANTS USED | MECHANISMS	| LINKS |
 |-------|-----------------|-------------|-------|
 | a|Electrical   | ||
-|1.|Raspberry Pi Model B+ Board -  RASPBERRY-MODB+-512|
-
-
+|1.|Raspberry Pi Model B+ Board -  RASPBERRY-MODB+-512|runs the chess engine Stockfish and a chess rules library called Chessboard. |https://cpc.farnell.com/raspberry-pi/raspberry-modb-512/raspberry-pi-board-model-b-512mb/dp/SC13456?CMP=EU-Avnet-PLP-cross-sell|
