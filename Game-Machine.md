@@ -1,6 +1,3 @@
-# Game Machine
-## Team 17:
-### 1. Nihar Bagewadi
-### 2. Nandita Malakar
-### 3. Nidhi Kumari
-### 4. Prajwal  
+## What kind of information sources are to be searched?
+### SEARCH THROUGH INTERNET
+Some information are what kind of gaming machine it is, what will be its cost of production, coding required, functions performed,materials required
