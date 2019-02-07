@@ -15,7 +15,7 @@
 |4.What type of game machine do u want?|Robotic game machine|objective|
 |5.How much can it cost?|It should be less than Rs.4000|constraint|
 |6.What can be the approximate weight of the game machine?|It should be around 2 or 3 kg.|constraint| 
-|7.What can be the size of the game machine?|around 1000 cm cube|constraint|
+|7.What can be the size of the game machine?|around 25x25x25 |constraint|
 |8.What should be the shape of machine?|It should be cuboidal|constraint| 
 |9.What extra feature does this machine could have?|It should have good visual effects|function|
 |10.For how long player can play game at one attempt?|for 10 min|function|
@@ -75,7 +75,7 @@ Based on the information gathered through interaction with client, initial surve
 
 2. The weight of machine should be less than 3 kilogram.
 
-3. The size of the machine should be less than 1000 cm cube.
+3. The size of the machine should be less than 25x25x25.
 
 
 |Problem definition version  1.2|
