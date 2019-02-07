@@ -42,6 +42,15 @@ This site describes a fully working chess computer that recognises piece positio
 |2.|Arduino Uno Rev 3|controlls board|https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000066_featured_4.jpg|
 
 Other examples of gaming machines:
-1.
+1.Rock Paper Scissor Game
+2.Pinball Machine
+3. Shooting Game
+Some DIY projects are:
+1.Game boards
+2.Mobile Retro 
+3.Gaming Platform
+4.Gaming Emulator
+
+
 ### Cost of estimation
 Looking at the market quality, efficiency, built quality and user friendliness of the product the machine would cost around 2000 to 4000 Rupees.
