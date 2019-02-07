@@ -43,3 +43,5 @@ This site describes a fully working chess computer that recognises piece positio
 
 Other examples of gaming machines:
 1.
+### Cost of estimation
+Looking at the market quality, efficiency, built quality and user friendliness of the product the machine would cost around 2000 to 4000 Rupees.
