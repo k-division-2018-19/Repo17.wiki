@@ -56,6 +56,15 @@ https://www.instructables.com/id/Tabletop-Gaming-Master-Die/
 https://www.instructables.com/id/DIY-Wireless-Joystick-Wireless-Gaming/
 5.## Gaming gestures
 ![games](https://cdn.instructables.com/F6M/ZLTH/IIGC6OFW/F6MZLTHIIGC6OFW.RECTANGLE1.jpg)
+## Some References
+1.      instructables.com
+2.	globalepartners.com
+3.	youtu.be/UmLWUuH0vbU
+4.	youtu.be/daWU20h_xlg
+5.	indiamart.com
+6.	mechatronics.com
+7.	engineersgarage.com
+
 
 
 ### Cost of estimation
