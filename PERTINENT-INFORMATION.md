@@ -1,4 +1,4 @@
-# GAME MACHINE
+1. 1. * 1. # GAME MACHINE
 
 ## Introduction
 ### The nature the games sparked competition among players, who could record their high scores … and were determined to mark their space at the top of the list.
