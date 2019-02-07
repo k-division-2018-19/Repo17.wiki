@@ -1,4 +1,4 @@
-1. 1. * 1. # GAME MACHINE
+### ### 1. 1. * 1. # GAME MACHINE
 
 ## Introduction
 ### The nature the games sparked competition among players, who could record their high scores … and were determined to mark their space at the top of the list.
@@ -45,7 +45,7 @@ Other examples of gaming machines:
 1.Rock Paper Scissor Game
 2.Pinball Machine
 3. Shooting Game
-Some DIY projects are:
+### Some DIY projects are:
 1.## Game boards
 https://youtu.be/iWmxBmxxAc4
 2.## Mobile Retro 
