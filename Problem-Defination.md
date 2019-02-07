@@ -1,7 +1,7 @@
 ## Designers:-
 1. Nandita Malakar
 2. Nidhi Kumari
-3. Nihar
+3. Nihar Bagewadi
 4. Prajwal
 
 
@@ -9,15 +9,15 @@
 
 |Questions|Answers|category|
 |-|-|-|
-|1.what kind of game machine do you want?(entertainment/learning)|which can entertain people.|objective|
-|2.what age group of people is targated?|All age group specially children.|objective|
+|1.What kind of game machine do you want?(entertainment/learning)|Which can entertain people.|objective|
+|2.What age group of people is targeted?|All age group specially children.|objective|
 |3.Should the machine be portable or stationary?|The machine should be portable|objective|
-|4.What type of game machine do u want?|robotic game machine|objective|
-|5.How much can it cost?|it should be less than Rs.4000|constraint|
-|6.What can be the approximate weight of the game machine?|it should be around 1 or 2 kg|constraint| 
+|4.What type of game machine do u want?|Robotic game machine|objective|
+|5.How much can it cost?|It should be less than Rs.4000|constraint|
+|6.What can be the approximate weight of the game machine?|It should be around 2 or 3 kg.|constraint| 
 |7.What can be the size of the game machine?|around 1000 cm cube|constraint|
-|8.What should be the shape of machine?|it should be cuboidal|constraint| 
-|9.What extra feature does this machine could have?|it should have good visual effects|function|
+|8.What should be the shape of machine?|It should be cuboidal|constraint| 
+|9.What extra feature does this machine could have?|It should have good visual effects|function|
 |10.For how long player can play game at one attempt?|for 10 min|function|
 |11.How it should interact with player?|By displaying messages|function|
 |12.How game machine should get activated?|By code|functions|
@@ -66,7 +66,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem version 1.1|
 |:-----------------:| 
-|Design a game machine which safe for public,it should be affordable,it should be user friendly and it should be portable.|
+|Design a game machine which safe for public,it should be affordable, should be user friendly and portable.|
 
 
 ## Identify constraints
@@ -92,7 +92,7 @@ Based on the information gathered through interaction with client, initial surve
 
 3. It should interact with user by displaying messages.
 
-4. Game machine should get activated by some code.
+4. Game machine should get activated by some code or coin.
 
 
 |Problems definition version 1.3|
@@ -100,5 +100,5 @@ Based on the information gathered through interaction with client, initial surve
 |Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 1000 cm cube.It should have good visual effects.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and Game machine should get activated by some code.|
 
 ##  Problem Statement
-Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 1000 cm cube.It should have good visual effects.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and Game machine should get activated by some code.
+Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 1000 cm cube.It should have good visual effects.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and Game machine should get activated by some code or coin.
 
