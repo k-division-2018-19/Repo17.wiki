@@ -1,4 +1,4 @@
-### ### 1. 1. * 1. # GAME MACHINE
+# GAME MACHINE
 
 ## Introduction
 ### The nature the games sparked competition among players, who could record their high scores … and were determined to mark their space at the top of the list.
@@ -8,10 +8,9 @@ The first recognized example of a game machine was unveiled by Dr. Edward Uhler 
 However, the first game system designed for commercial home use did not emerge until nearly three decades later, when Ralph Baer and his team released his prototype, the “Brown Box,” in 1967.
 
 ## Gaming machine.
-Gaming machines were being introduced in the man kind mainly for entertaining purpose  . The different types of gaming machines proved to be very helpful in making them stress free and healthy in their regular busy mode of life. There were many mental and physical efforts in establishing and developing the games which serve many purposes to make someone very active. 
-
-There are certain examples of some existing gaming machines listed below:
+Gaming machines were being introduced in the man kind mainly for entertaining purpose  . The different types of gaming machines proved to be very helpful in making them stress free and healthy in their regular busy mode of life. There were many mental and physical efforts in establishing and developing the games which serve many purposes to make someone very active. There are certain examples of some gaming machines listed below:
   
+
 ## 1. Arduino Controlled Pinball Machine:
 Arduino Controlled Pinball Machine
 
@@ -40,32 +39,17 @@ This site describes a fully working chess computer that recognises piece positio
 | a|Electrical   | ||
 |1.|Raspberry Pi Model B+ Board -  RASPBERRY-MODB+-512|runs the chess engine Stockfish and a chess rules library called Chessboard. |https://cpc.farnell.com/raspberry-pi/raspberry-modb-512/raspberry-pi-board-model-b-512mb/dp/SC13456?CMP=EU-Avnet-PLP-cross-sell|
 |2.|Arduino Uno Rev 3|controlls board|https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000066_featured_4.jpg|
+|3.|LCD display|It displays levels and options|https://whatis.techtarget.com/definition/LCD-liquid-crystal-display|
+|b.|mechanical| ||
+|1.|wooden board|mechanical support|https://www.google.com/search?q=wooden+chess+board&rlz=1C1CHBF_enIN814IN814&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjLwrXQhqrgAhVDPHAKHUWxD_YQ_AUIDigB&biw=1494&bih=742#|
+## 3.Simulator car
+Car racing is not possible nowadays in heavy traffic.so to provide same experience ,it gives the natural feel,because it has got all the driving components that racing car has,the gaming world has given the gamers 'the simulator car'.it is perfect blend of elecronic and mechanical components.
+![](https://t2.ftcdn.net/jpg/02/38/61/29/400_F_238612921_isC1z45RPi45DwsYIARDXHbbjkrLXIK6.jpg)
+|SL. No | COMPONANTS USED | MECHANISMS	| LINKS |
+|-------|-----------------|-------------|-------|
+| a|Electrical   | ||
+|1.|piezo sensors|it senses the presssure allows current accordingly|http://www.airmartechnology.com/?gclid=EAIaIQobChMIvu3NzZKq4AIVVCUrCh2P7wYkEAMYASAAEgJBdPD_BwE|
+|2.|LED screen|displays the virtual racing|https://cdn.mos.cms.futurecdn.net/b5NjmopyQRnnpiNQp4X3tR-970-80.jpg|
+| b.|mechanical| ||
+|1.| st
 
-Other examples of gaming machines:
-1.Rock Paper Scissor Game
-2.Pinball Machine
-3. Shooting Game
-### Some DIY projects are:
-1.### Game boards
-https://youtu.be/iWmxBmxxAc4
-2.### Mobile Retro 
-https://www.instructables.com/id/fallout-themed-gaming-computer/
-3.### Gaming Platform
-https://www.instructables.com/id/Tabletop-Gaming-Master-Die/
-4.### Gaming Emulator
-https://www.instructables.com/id/DIY-Wireless-Joystick-Wireless-Gaming/
-5.### Gaming gestures
-![games](https://cdn.instructables.com/F6M/ZLTH/IIGC6OFW/F6MZLTHIIGC6OFW.RECTANGLE1.jpg)
-## Some References
-1.      instructables.com
-2.	globalepartners.com
-3.	youtu.be/UmLWUuH0vbU
-4.	youtu.be/daWU20h_xlg
-5.	indiamart.com
-6.	mechatronics.com
-7.	engineersgarage.com
-
-
-
-### Cost of estimation
-Looking at the market quality, efficiency, built quality and user friendliness of the product the machine would cost around 2000 to 4000 Rupees.
