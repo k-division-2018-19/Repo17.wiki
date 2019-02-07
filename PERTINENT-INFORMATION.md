@@ -21,7 +21,7 @@ This document will provide a description of how this machine was built. I will t
 
 ![](https://hackster.imgix.net/uploads/cover_image/file/111515/DSCN0391.JPG?auto=compress%2Cformat&w=900&h=675&fit=min)
  
- |SL. No| COMPONANTS USED | MECHANISMS	| LINKS |
+ |SL. No| COMPONENTS USED | MECHANISMS	| LINKS |
  |-------|-----------------|-------------|-------|
  | a     |Electrical   | ||
  |1.     |Arduino|It determines when switches are activated, it turns lights on or off accordingly, it keeps track of scoring.|      https://www.youtube.com/watch?v=EELLFGi0vMk|
@@ -34,7 +34,7 @@ This document will provide a description of how this machine was built. I will t
  ## 2. Wooden Chess Board with Piece Recognition
 This site describes a fully working chess computer that recognises piece positions using reed switches and signals its move using a LED on each square. https://www.youtube.com/watch?v=f4WUa8H0cPo,It runs from an Arduino which controls the board, connected to a Raspberry PI which runs the chess engine Stockfish and a chess rules library called Chessboard. It is completely self contained, just plug it in, press the green button and you are playing.![](https://hackster.imgix.net/uploads/cover_image/file/107575/Chess%20Computer.JPG?auto=compress%2Cformat&w=900&h=675&fit=min)
  
-|SL. No | COMPONANTS USED | MECHANISMS	| LINKS |
+|SL. No | COMPONENTS USED | MECHANISMS	| LINKS |
 |-------|-----------------|-------------|-------|
 | a|Electrical   | ||
 |1.|Raspberry Pi Model B+ Board -  RASPBERRY-MODB+-512|runs the chess engine Stockfish and a chess rules library called Chessboard. |https://cpc.farnell.com/raspberry-pi/raspberry-modb-512/raspberry-pi-board-model-b-512mb/dp/SC13456?CMP=EU-Avnet-PLP-cross-sell|
@@ -44,12 +44,31 @@ This site describes a fully working chess computer that recognises piece positio
 |1.|wooden board|mechanical support|https://www.google.com/search?q=wooden+chess+board&rlz=1C1CHBF_enIN814IN814&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjLwrXQhqrgAhVDPHAKHUWxD_YQ_AUIDigB&biw=1494&bih=742#|
 ## 3.Simulator car
 Car racing is not possible nowadays in heavy traffic.so to provide same experience ,it gives the natural feel,because it has got all the driving components that racing car has,the gaming world has given the gamers 'the simulator car'.it is perfect blend of elecronic and mechanical components.
+
+
 ![](https://t2.ftcdn.net/jpg/02/38/61/29/400_F_238612921_isC1z45RPi45DwsYIARDXHbbjkrLXIK6.jpg)
-|SL. No | COMPONANTS USED | MECHANISMS	| LINKS |
+
+
+
+|SL. No | COMPONENTS USED | MECHANISMS	| LINKS |
 |-------|-----------------|-------------|-------|
 | a|Electrical   | ||
 |1.|piezo sensors|it senses the presssure allows current accordingly|http://www.airmartechnology.com/?gclid=EAIaIQobChMIvu3NzZKq4AIVVCUrCh2P7wYkEAMYASAAEgJBdPD_BwE|
 |2.|LED screen|displays the virtual racing|https://cdn.mos.cms.futurecdn.net/b5NjmopyQRnnpiNQp4X3tR-970-80.jpg|
 | b.|mechanical| ||
-|1.| st
+|1.| springs|temprorily stores potential energy|https://www.meineke.com/blog/types-of-springs-for-your-vehicle/|
+|2.| gears| transfer energy|https://www.google.com/imgres?imgurl=https://basic2tech.files.wordpress.com/2015/12/gears2a.png&imgrefurl=https://basic2tech.wordpress.com/2015/12/17/gears/&h=915&w=1024&tbnid=XbHYHTRsxud2JM:&q=gears&tbnh=178&tbnw=200&usg=AI4_-kQXdpJ0wAi5gjeNPsw-V8HXHr2Qsw&vet=1&docid=NOchU2-UO4xArM&itg=1&sa=X&ved=2ahUKEwiz4J6DmKrgAhXJpY8KHeYPA44Q_B0wI3oECAIQBg|
+|3.|s## teering|judges the direction of wheel|https://www.google.com/imgres?imgurl=https://www.carpowergrid.com/media/catalog/product/s/p/sparco_p270_leather_steering_wheel_india.jpg&imgrefurl=https://www.carpowergrid.com/sparco-p270-steering-wheel-leather-black/&h=1200&w=1200&tbnid=uMxlGcS0T35XHM:&q=steering&tbnh=186&tbnw=186&usg=AI4_-kRDR55ukUCr1QfbnG5DZ0IyCrlq7Q&vet=1&docid=SSdbIxUeyW3PdM&itg=1&sa=X&ved=2ahUKEwjUr6SjmKrgAhXLinAKHVHKBckQ_B0wH3oECAEQBg|
 
+## 4.Slot machine
+A slot machine , known variously as a fruit machine , puggy ,the slots (Canadian and American English), poker machine/pokies.The classic mechanical designs have been almost completely replaced by computer-controlled machines. But the game has remained the same. The player pulls a handle to rotate a series of reels (typically three) that have pictures printed on them. Winning or losing is determined by which pictures line up with the pay line, a line in the middle of a viewing window. If each reel shows the same winning picture along the pay line, you win (certain single images are sometimes winners as well). The amount you win -- the payout -- depends on which pictures land along the pay line.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Las_Vegas_slot_machines.jpg/300px-Las_Vegas_slot_machines.jpg)
+
+|SL. No | COMPONENTS USED | MECHANISMS	| LINKS |
+|-------|-----------------|-------------|-------|
+| a|Electrical   | ||
+|1.|computerization|coding has been done|https://en.wikipedia.org/wiki/Slot_machine#Computerization|
+|b.|mechanical| ||
+|1.|springs and bearings|tranfers energy and bearings reduce friction while rolling|https://www.meineke.com/blog/types-of-springs-for-your-vehicle/|
+|2.|lever|to trigger the mechanical functions|http://cdn.shopify.com/s/files/1/2046/8557/products/Yellow-Octopus-Coin-Operated-Slot-Machine-Pokie-Money-Box_1024x1024.jpg?v=1533717177|
