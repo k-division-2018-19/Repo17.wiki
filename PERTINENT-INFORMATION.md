@@ -72,3 +72,7 @@ A slot machine , known variously as a fruit machine , puggy ,the slots (Canadian
 |b.|mechanical| ||
 |1.|springs and bearings|tranfers energy and bearings reduce friction while rolling|https://www.meineke.com/blog/types-of-springs-for-your-vehicle/|
 |2.|lever|to trigger the mechanical functions|http://cdn.shopify.com/s/files/1/2046/8557/products/Yellow-Octopus-Coin-Operated-Slot-Machine-Pokie-Money-Box_1024x1024.jpg?v=1533717177|
+
+
+
+## reference
