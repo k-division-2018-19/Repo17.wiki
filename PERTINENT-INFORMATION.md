@@ -32,9 +32,10 @@ This document will provide a description of how this machine was built. I will t
 |2.|Ball Shooter or Plunger|shoots the pinball|http://www.marcospecialties.com/pinball-parts/B-12445|
 
  ## 2. Wooden Chess Board with Piece Recognition
-This site describes a fully working chess computer that recognises piece positions using reed switches and signals its move using a LED on each square. https://www.youtube.com/watch?v=f4WUa8H0cPo,It runs from an Arduino which controls the board, connected to a Raspberry PI which runs the chess engine Stockfish and a chess rules library called Chessboard. It is completely self contained, just plug it in, press the green button and you are playing.
+This site describes a fully working chess computer that recognises piece positions using reed switches and signals its move using a LED on each square. https://www.youtube.com/watch?v=f4WUa8H0cPo,It runs from an Arduino which controls the board, connected to a Raspberry PI which runs the chess engine Stockfish and a chess rules library called Chessboard. It is completely self contained, just plug it in, press the green button and you are playing.![](https://hackster.imgix.net/uploads/cover_image/file/107575/Chess%20Computer.JPG?auto=compress%2Cformat&w=900&h=675&fit=min)
  
 |SL. No | COMPONANTS USED | MECHANISMS	| LINKS |
 |-------|-----------------|-------------|-------|
 | a|Electrical   | ||
 |1.|Raspberry Pi Model B+ Board -  RASPBERRY-MODB+-512|runs the chess engine Stockfish and a chess rules library called Chessboard. |https://cpc.farnell.com/raspberry-pi/raspberry-modb-512/raspberry-pi-board-model-b-512mb/dp/SC13456?CMP=EU-Avnet-PLP-cross-sell|
+|2.|Arduino Uno Rev 3|controlls board|https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000066_featured_4.jpg|
