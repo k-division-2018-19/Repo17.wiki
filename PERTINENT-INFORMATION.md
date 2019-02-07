@@ -8,9 +8,10 @@ The first recognized example of a game machine was unveiled by Dr. Edward Uhler 
 However, the first game system designed for commercial home use did not emerge until nearly three decades later, when Ralph Baer and his team released his prototype, the “Brown Box,” in 1967.
 
 ## Gaming machine.
-Gaming machines were being introduced in the man kind mainly for entertaining purpose  . The different types of gaming machines proved to be very helpful in making them stress free and healthy in their regular busy mode of life. There were many mental and physical efforts in establishing and developing the games which serve many purposes to make someone very active. There are certain examples of some gaming machines listed below:
-  
+Gaming machines were being introduced in the man kind mainly for entertaining purpose  . The different types of gaming machines proved to be very helpful in making them stress free and healthy in their regular busy mode of life. There were many mental and physical efforts in establishing and developing the games which serve many purposes to make someone very active. 
 
+There are certain examples of some existing gaming machines listed below:
+  
 ## 1. Arduino Controlled Pinball Machine:
 Arduino Controlled Pinball Machine
 
@@ -39,3 +40,6 @@ This site describes a fully working chess computer that recognises piece positio
 | a|Electrical   | ||
 |1.|Raspberry Pi Model B+ Board -  RASPBERRY-MODB+-512|runs the chess engine Stockfish and a chess rules library called Chessboard. |https://cpc.farnell.com/raspberry-pi/raspberry-modb-512/raspberry-pi-board-model-b-512mb/dp/SC13456?CMP=EU-Avnet-PLP-cross-sell|
 |2.|Arduino Uno Rev 3|controlls board|https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000066_featured_4.jpg|
+
+Other examples of gaming machines:
+1.
