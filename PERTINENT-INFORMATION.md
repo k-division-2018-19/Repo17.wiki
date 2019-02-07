@@ -49,9 +49,11 @@ Some DIY projects are:
 1.Game boards
 https://youtu.be/iWmxBmxxAc4
 2.Mobile Retro 
-
+https://www.instructables.com/id/fallout-themed-gaming-computer/
 3.Gaming Platform
+https://www.instructables.com/id/Tabletop-Gaming-Master-Die/
 4.Gaming Emulator
+https://www.instructables.com/id/DIY-Wireless-Joystick-Wireless-Gaming/
 5.Gaming gestures
 ![games](https://cdn.instructables.com/F6M/ZLTH/IIGC6OFW/F6MZLTHIIGC6OFW.RECTANGLE1.jpg)
 
