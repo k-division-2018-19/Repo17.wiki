@@ -46,15 +46,15 @@ Other examples of gaming machines:
 2.Pinball Machine
 3. Shooting Game
 ### Some DIY projects are:
-1.## Game boards
+1.### Game boards
 https://youtu.be/iWmxBmxxAc4
-2.## Mobile Retro 
+2.### Mobile Retro 
 https://www.instructables.com/id/fallout-themed-gaming-computer/
-3.## Gaming Platform
+3.### Gaming Platform
 https://www.instructables.com/id/Tabletop-Gaming-Master-Die/
-4.## Gaming Emulator
+4.### Gaming Emulator
 https://www.instructables.com/id/DIY-Wireless-Joystick-Wireless-Gaming/
-5.## Gaming gestures
+5.### Gaming gestures
 ![games](https://cdn.instructables.com/F6M/ZLTH/IIGC6OFW/F6MZLTHIIGC6OFW.RECTANGLE1.jpg)
 ## Some References
 1.      instructables.com
