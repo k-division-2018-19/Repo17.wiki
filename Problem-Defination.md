@@ -1,0 +1,105 @@
+## Designers:-
+•	Kausthuba C
+ •	Sneha.G. Kurdekar
+ •	Dhanush.S.Patankar
+
+
+
+
+## Questions asked to clients for arriving at objectives, functions and constraints
+
+|Questions|Answers|category|
+|-|-|-|
+|1.what kind of game machine do you want?(entertainment/learning)|which can entertain people.|objective|
+|2.what age group of people is targated?|All age group specially children.|objective|
+|3.Should the machine be portable or stationary?|The machine should be portable|objective|
+|4.What type of game machine do u want?|robotic game machine|objective|
+|5.How much can it cost?|it should be less than Rs.4000|constraint|
+|6.What can be the approximate weight of the game machine?|it should be around 1 or 2 kg|constraint| 
+|7.What can be the size of the game machine?|around 1000 cm cube|constraint|
+|8.What should be the shape of machine?|it should be cuboidal|constraint| 
+|9.What extra feature does this machine could have?|it should have good visual effects|function|
+|10.For how long player can play game at one attempt?|for 10 min|function|
+|11.How it should interact with player?|By displaying messages|function|
+|12.How game machine should get activated?|By code|functions|
+
+## Obtain the information through basic survey and customer interaction and arrive at requirements
+
+|Observation and from Lit. survey|Requirements|
+|:-------------------------------|:-----------| 
+|1. Game machine should not be heavy.|Its weight should be less than 3 kg.|
+|2. The machine should be affordable.|Cost of machine should be less than Rs. 4000|
+|3. The machine should be easy to carry|It should be portable|
+
+
+## Identify client’s objectives:-
+
+|Sl. No|Objectives|
+|:-----|:---------|
+|01|Game machine should be safe.|
+|02|Game machine should be affordable.|
+|03|Machine should be easy to use and should be user friendly.|
+|04|Game machine should be portable.|
+
+## Prioritize the identified design objectives
+
+Priority among various objectives is set through a technique called Pair-wise Comparison             Chart (PCC) 
+
+|Objectives|safety|Affordable|user friendly|Portable|Score|
+|:---------|:---------------:|:---:|:---------:|:-------:|:----:|
+|safety|***|1|1|1|3|
+|Affordable|0|***|1|1|2|
+|user friendly|0|0|***|1|1|
+|Portable|0|0|0|***|0|
+
+
+### Rank the objectives in order of decreasing value of importance and the list is  
+1. Safety	
+2. Affordable 
+3. User friendly
+4. Portable
+
+
+
+
+Based on the information gathered through interaction with client, initial survey and completing phase the problem definition is formulated as follows :-
+
+
+|Problem version 1.1|
+|:-----------------:| 
+|Design a game machine which safe for public,it should be affordable,it should be user friendly and it should be portable.|
+
+
+## Identify constraints
+
+1. The cost of machine should be less than 4000 Rupees.
+
+2. The weight of machine should be less than 3 kilogram.
+
+3. The size of the machine should be less than 1000 cm cube.
+
+
+|Problem definition version  1.2|
+|:-----------------------------:|
+|Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 1000 cm cube.|
+
+
+
+## Establish functions 
+
+1.It should have good visual effects.
+
+2. At one attempt the player can play game for only 10 min.
+
+3. It should interact with user by displaying messages.
+
+4. Game machine should get activated by some code.
+
+
+|Problems definition version 1.3|
+|:-----------------------------:|
+|Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 1000 cm cube.It should have good visual effects.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and Game machine should get activated by some code.|
+
+##  Problem Statement
+Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 1000 cm cube.It should have good visual effects.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and Game machine should get activated by some code.
+
