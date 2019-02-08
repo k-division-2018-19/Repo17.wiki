@@ -72,7 +72,22 @@ A slot machine , known variously as a fruit machine , puggy ,the slots (Canadian
 |b.|mechanical| ||
 |1.|springs and bearings|tranfers energy and bearings reduce friction while rolling|https://www.meineke.com/blog/types-of-springs-for-your-vehicle/|
 |2.|lever|to trigger the mechanical functions|http://cdn.shopify.com/s/files/1/2046/8557/products/Yellow-Octopus-Coin-Operated-Slot-Machine-Pokie-Money-Box_1024x1024.jpg?v=1533717177|
+ 
 
+## Reference :
+1.https://youtu.be/NefiXZ7BCsE
+2.https://youtu.be/dyqY6foVHlk
+3.https://youtu.be/EELLFGi0vMk
+4.https://youtu.be/hSp-GUl2C6k
+5.https://youtu.be/zj-x_yfDfUQ
+6.https://youtu.be/iWmxBmxxAc4
+7.https://youtu.be/0Sk8tsyRRcU
+8.https://www.instructables.com/id/Gaming-Emulator/
+9.https://www.instructables.com/id/DIY-Home-Arcade-Machine/
+10.https://www.youtube.com/watch?v=wlBDWM9Ci3A
+11.https://www.hackster.io/user875241880/arduino-controlled-game-pong-bot-vs-human-2e91fd
+12.https://www.hackster.io/GordPayne/arduino-ping-pong-ball-cannon-3c1fdd
+13.
 
 
 
