@@ -21,7 +21,7 @@
 |7.What can be the approximate weight of the game machine?|It should be around 2 or 3 kg.|constraint| 
 |8.What can be the size of the game machine?|Around 25x25x25 cm|constraint|
 |9.What should be the shape of machine?|It should be cuboidal|constraint| 
-|10.For how long player can play game at one attempt?|for 10 min|function|
+|10.For how long player can play game at one attempt?|For 10 min.|function|
 |11.How it should interact with player?|By displaying messages|function|
 |12.How game machine should get activated?|By code|functions|
 
@@ -73,7 +73,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem version 1.1|
 |:-----------------:| 
-|Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and it should be portable.|
+|Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable.|
 
 
 ## Identify constraints
@@ -87,7 +87,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem definition version  1.2|
 |:-----------------------------:|
-|Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and it should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.|
+|Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.|
 
 
 
@@ -102,8 +102,8 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problems definition version 1.3|
 |:-----------------------------:|
-|Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and it should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and game machine should get activated by some code.|
+|Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and game machine should get activated by some code.|
 
 ##  Problem Statement
-Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and it should get activated by some code.
+Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and it should get activated by some code.
 
