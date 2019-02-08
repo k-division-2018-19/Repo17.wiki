@@ -13,15 +13,15 @@
 |2.What age group of people is targeted?|All age group specially children.|objective|
 |3.Should the machine be portable or stationary?|The machine should be portable|objective|
 |4.What type of game machine do u want?|Robotic game machine|objective|
-|5.How much does it cost?|It should be less than Rs.4000|constraint|
-|6.What can be the approximate weight of the game machine?|It should be around 2 or 3 kg.|constraint| 
-|7.What can be the size of the game machine?|around 25x25x25 |constraint|
-|8.What should be the shape of machine?|It should be cuboidal|constraint| 
-|9.What extra feature does this machine could have?|It should have good visual effects|function|
+|5.How many players can play this game?|It should be played by pair of peoples that is by 2 people|objective|
+|6.How much does it cost?|It should be less than Rs.4000|constraint|
+|7.What can be the approximate weight of the game machine?|It should be around 2 or 3 kg.|constraint| 
+|8.What can be the size of the game machine?|around 25x25x25 |constraint|
+|9.What should be the shape of machine?|It should be cuboidal|constraint| 
 |10.For how long player can play game at one attempt?|for 10 min|function|
 |11.How it should interact with player?|By displaying messages|function|
 |12.How game machine should get activated?|By code|functions|
-|13.How many players can play this game?|It should be played by pair of peoples that is either 2 people or 4 people|functions|
+
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 
@@ -87,21 +87,19 @@ Based on the information gathered through interaction with client, initial surve
 
 ## Establish functions 
 
-1.It should have good visual effects.
+1. At one attempt the player can play game for only 10 min.
 
-2. At one attempt the player can play game for only 10 min.
+2. It should interact with user by displaying messages.
 
-3. It should interact with user by displaying messages.
+3. Game machine should get activated by some code or coin.
 
-4. Game machine should get activated by some code or coin.
-
-5. Game should be played by pair of peoples that is either 2 people or 4 people.
+4. Game should be played by pair of peoples that is by 2 people. 
 
 
 |Problems definition version 1.3|
 |:-----------------------------:|
-|Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.It should have good visual effects.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and game machine should get activated by some code and game should be played by pair of peoples that is either 2 people or 4 people.|
+|Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and game machine should get activated by some code and game should be played by pair of peoples that is by 2 people|
 
 ##  Problem Statement
-Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.It should have good visual effect.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and it should get activated by some code or coin and game should be played by pair of peoples that is either 2 people or 4 people.
+Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and it should get activated by some code or coin and game should be played by pair of peoples that is by 2 people.
 
