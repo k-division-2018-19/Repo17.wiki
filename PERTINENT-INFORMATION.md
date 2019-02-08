@@ -162,7 +162,7 @@ The robots need power to provide the voltage signals that make the motors turn, 
 4.Motor Driver=> Motor drivers acts as an interface between the motors and the control circuits. Motor require high amount of current whereas the controller circuit works on low current signals. So the function of motor drivers is to take a low-current control signal and then turn it into a higher-current signal that can drive a motor.
 
 ![](https://playground.arduino.cc/uploads/Main/adafruit-motorshield2.jpg)
-
+## 
 
 ### Cost of the product will be between Rs 2000 and Rs 4000.
 
