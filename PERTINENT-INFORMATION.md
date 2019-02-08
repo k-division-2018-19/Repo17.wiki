@@ -87,7 +87,8 @@ A slot machine , known variously as a fruit machine , puggy ,the slots (Canadian
 10.https://www.youtube.com/watch?v=wlBDWM9Ci3A
 11.https://www.hackster.io/user875241880/arduino-controlled-game-pong-bot-vs-human-2e91fd
 12.https://www.hackster.io/GordPayne/arduino-ping-pong-ball-cannon-3c1fdd
-13.
-
+13.http://www.arcadegamingmachines.com/product-category.aspx?catid=3
+14.www.hackster.io
+15.techcrunch.com
 
 
