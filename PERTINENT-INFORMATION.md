@@ -131,7 +131,7 @@ Car racing is not possible nowadays in heavy traffic.so to provide same experien
 |3.|s## teering|judges the direction of wheel|https://www.google.com/imgres?imgurl=https://www.carpowergrid.com/media/catalog/product/s/p/sparco_p270_leather_steering_wheel_india.jpg&imgrefurl=https://www.carpowergrid.com/sparco-p270-steering-wheel-leather-black/&h=1200&w=1200&tbnid=uMxlGcS0T35XHM:&q=steering&tbnh=186&tbnw=186&usg=AI4_-kRDR55ukUCr1QfbnG5DZ0IyCrlq7Q&vet=1&docid=SSdbIxUeyW3PdM&itg=1&sa=X&ved=2ahUKEwjUr6SjmKrgAhXLinAKHVHKBckQ_B0wH3oECAEQBg|
 
 ## 4.Slot machine
-A slot machine , known variously as a fruit machine , puggy ,the slots (Canadian and American English), poker machine/pokies.The classic mechanical designs have been almost completely replaced by computer-controlled machines. But the game has remained the same. The player pulls a handle to rotate a series of reels (typically three) that have pictures printed on them. Winning or losing is determined by which pictures line up with the pay line, a line in the middle of a viewing window. If each reel shows the same winning picture along the pay line, you win (certain single images are sometimes winners as well). The amount you win -- the payout -- depends on which pictures land along the pay line.
+A slot machine , known variously as a fruit machine , puggy ,the slots (Canadian and American English), poker machine/pokies. The classic mechanical designs have been almost completely replaced by computer-controlled machines. But the game has remained the same. The player pulls a handle to rotate a series of reels (typically three) that have pictures printed on them. Winning or losing is determined up with the pay line, a line in the middle of a viewing window. If each reel shows the same winning picture along the pay line, you win (certain single images are sometimes winners as well). The amount you win -- the payout -- depends on which pictures land along the pay line.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Las_Vegas_slot_machines.jpg/300px-Las_Vegas_slot_machines.jpg)
 
@@ -154,7 +154,7 @@ Depending upon the demands of the operations to be handled by the robot ,differe
 The robots need power to provide the voltage signals that make the motors turn, the sensors operate and the robot brain. The simplest way of doing so is to use batteries. ... Rechargeable batteries can be used to help this.
 ![](https://images-na.ssl-images-amazon.com/images/I/71ecltR6HdL._SX425_.jpg)
 
-3. Arduino=>The Arduino Robot is the first official Arduino on wheels. The robot has two processors, one on each of its two boards. The Motor Board controls the motors, and the Control Board reads sensors and decides how to operate. Each of the boards is a full Arduino board programmable using the Arduino IDE
+3. Arduino=>The Arduino Robot is the first official Arduino on wheels. The robot has two processors, one on each of its two boards. The Motor Board controls the motors, and the Control Board reads and decides how to operate. Each of the boards is a full Arduino board programmable using the Arduino IDE
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg)
 
