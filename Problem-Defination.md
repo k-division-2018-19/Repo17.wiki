@@ -80,7 +80,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem definition version  1.2|
 |:-----------------------------:|
-|Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 1000 cm cube.|
+|Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25.|
 
 
 
@@ -97,8 +97,8 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problems definition version 1.3|
 |:-----------------------------:|
-|Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 1000 cm cube.It should have good visual effects.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and Game machine should get activated by some code.|
+|Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.It should have good visual effects.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and Game machine should get activated by some code.|
 
 ##  Problem Statement
-Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 1000 cm cube.It should have good visual effect.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and it should get activated by some code or coin.
+Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.It should have good visual effect.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and it should get activated by some code or coin.
 
