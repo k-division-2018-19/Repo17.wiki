@@ -27,8 +27,8 @@
 |Observation and from Lit. survey|Requirements|
 |:-------------------------------|:-----------| 
 |1. Game machine should not be heavy.|Its weight should be less than 3 kg.|
-|2. The machine should be affordable.|Cost of machine should be less than Rs. 4000|
-|3. The machine should be easy to carry|It should be portable|
+|2. The machine should be affordable.|Cost of machine should be less than Rs. 4000.|
+|3. The machine should be easy to carry.|It should be portable.|
 
 
 ## Identify client’s objectives:-
