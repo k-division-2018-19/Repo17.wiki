@@ -13,7 +13,7 @@
 |2.What age group of people is targeted?|All age group specially children.|objective|
 |3.Should the machine be portable or stationary?|The machine should be portable|objective|
 |4.What type of game machine do u want?|Robotic game machine|objective|
-|5.How much can it cost?|It should be less than Rs.4000|constraint|
+|5.How much does it cost?|It should be less than Rs.4000|constraint|
 |6.What can be the approximate weight of the game machine?|It should be around 2 or 3 kg.|constraint| 
 |7.What can be the size of the game machine?|around 25x25x25 |constraint|
 |8.What should be the shape of machine?|It should be cuboidal|constraint| 
