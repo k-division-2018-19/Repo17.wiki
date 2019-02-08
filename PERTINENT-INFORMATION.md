@@ -144,14 +144,14 @@ A slot machine , known variously as a fruit machine , puggy ,the slots (Canadian
 |1.|springs and bearings|tranfers energy and bearings reduce friction while rolling|https://www.meineke.com/blog/types-of-springs-for-your-vehicle/|
 |2.|lever|to trigger the mechanical functions|http://cdn.shopify.com/s/files/1/2046/8557/products/Yellow-Octopus-Coin-Operated-Slot-Machine-Pokie-Money-Box_1024x1024.jpg?v=1533717177|
 
-### Working principle of Common components needed for the design:
+## Working principle of Common components needed for the design:
 
-####1.Connecting wires=>
+1.Connecting wires=>
 Depending upon the demands of the operations to be handled by the robot ,different types of connecting wires may be used.They are used to connect the different sections of the system.
 
 ![](https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
 
-####2.Power supply=> 
+2.Power supply=> 
 The robots need power to provide the voltage signals that make the motors turn, the sensors operate and the robot brain. The simplest way of doing so is to use batteries. ... Rechargeable batteries can be used to help this.
 ![](https://images-na.ssl-images-amazon.com/images/I/71ecltR6HdL._SX425_.jpg)
 
@@ -161,7 +161,12 @@ The robots need power to provide the voltage signals that make the motors turn, 
 
 4.Motor Driver=> Motor drivers acts as an interface between the motors and the control circuits. Motor require high amount of current whereas the controller circuit works on low current signals. So the function of motor drivers is to take a low-current control signal and then turn it into a higher-current signal that can drive a motor.
 
-![](https://playground.arduino.cc/uploads/Main/adafruit-motorshield2.jpg)
+![](https://www.robotshop.com/media/catalog/product/cache/image/380x380/9df78eab33525d08d6e5fb8d27136e95/2/a/2a-dc-motor-driver-arduino-shield_1.jpg)
+
+
+5.Servo Motor=> A servomotor is a closed-loop servomechanism that uses position feedback to control its motion and final position. The input to its control is a signal (either analogue or digital) representing the position commanded for the output shaft. 
+
+![](https://www.elprocus.com/wp-content/uploads/2017/01/DC-Motor-1.png)
 ## 
 
 ### Cost of the product will be between Rs 2000 and Rs 4000.
