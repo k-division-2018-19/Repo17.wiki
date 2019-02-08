@@ -8,7 +8,7 @@ The first recognized example of a game machine was unveiled by Dr. Edward Uhler 
 However, the first game system designed for commercial home use did not emerge until nearly three decades later, when Ralph Baer and his team released his prototype, the “Brown Box,” in 1967.
 
 ## Gaming machine.
-Gaming machines were being introduced in the man kind mainly for entertaining purpose  . The different types of gaming machines proved to be very helpful in making them stress free and healthy in their regular busy mode of life. There were many mental and physical efforts in establishing and developing the games which serve many purposes to make someone very active.
+Gaming machines were being introduced in the man kind mainly for entertaining purpose. The different types of gaming machines proved to be very helpful in making them stress free and healthy in their regular busy mode of life. There were many mental and physical efforts in establishing and developing the games which serve many purposes to make someone very active.
  
 ## Sources Of Information
 
@@ -31,7 +31,7 @@ https://www.instructables.com/class/Arduino-Class/
 ### Books
 #### Beginning Arduino (Technology in Action)
 
-Using clear, easy-to-follow examples, Beginning Arduino (Technology in Action) reveals the software side of Arduino and explains how to write well-crafted sketches using the modified C language of Arduino. No prior programming experience is required! The downloadable sample programs featured in the book can be used as-is or modified to suit your purpose 
+Using clear, easy-to-follow examples, Beginning Arduino (Technology in Action) reveals the software side of Arduino and explains how to write well-crafted sketches using the modified C language of Arduino. No prior programming experience is required! The downloadable sample programs featured in the book can be used as-is or modified to suit our purpose 
 
 ![](https://images-na.ssl-images-amazon.com/images/I/51ebnq9HmxL._SX403_BO1,204,203,200_.jpg)
 
@@ -83,11 +83,10 @@ There are certain examples of some gaming machines listed below:
   
 
 ## 1. Arduino Controlled Pinball Machine:
-Arduino Controlled Pinball Machine
 
-Building an Arduino controlled pinball machine required a combination of woodworking, mechanical, electronic and programming skills. It took about six months of part time effort to create and was the most complicated thing I’ve ever built. This is mainly because I was unable to find much information on how to build a pinball machine.
+Building an Arduino controlled pinball machine required a combination of woodworking, mechanical, electronic and programming skills. 
 
-This document will provide a description of how this machine was built. I will try to provide enough references so that if you decide to build your own, you should have an easier time of it than I did. At the same time, I cannot stress enough the need to test everything. I used a spare piece plywood to prototype every component before installing in the actual machine. This will save you a lot of grief in the long run.
+This document will provide a description of how this machine was built. 
 
 
 ![](https://hackster.imgix.net/uploads/cover_image/file/111515/DSCN0391.JPG?auto=compress%2Cformat&w=900&h=675&fit=min)
