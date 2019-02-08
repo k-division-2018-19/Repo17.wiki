@@ -42,25 +42,28 @@
 |01|Game machine should be safe.|
 |02|Game machine should be affordable.|
 |03|Machine should be easy to use and should be user-friendly.|
-|04|Game machine should be portable.|
+|04|Game should be multiplayer based.|
+|05|Game machine should be portable.|
 
 ## Prioritize the identified design objectives
 
 Priority among various objectives is set through a technique called Pair-wise Comparison             Chart (PCC) 
 
-|Objectives|safety|Affordable|user friendly|Portable|Score|
-|:---------|:---------------:|:---:|:---------:|:-------:|:----:|
-|safety|***|1|1|1|3|
-|Affordable|0|***|1|1|2|
-|user friendly|0|0|***|1|1|
-|Portable|0|0|0|***|0|
+|Objectives|safety|Affordable|user friendly|multiplayer|Portable|Score|
+|:---------|:---------------:|:---:|:---------:|:-------:|:----:|:----:|
+|safety|***|1|1|1|1|4|
+|Affordable|0|***|1|1|1|3|
+|user friendly|0|0|***|1|1|2|
+|multiplayer| 0|0 |0|***|1|1|
+|Portable|0|0|0|0|***|0|
 
 
 ### Rank the objectives in order of decreasing value of importance and the list is  
 1. Safety	
 2. Affordable 
 3. User friendly
-4. Portable
+4. Multi player
+5. Portable
 
 
 
@@ -70,7 +73,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem version 1.1|
 |:-----------------:| 
-|Design a game machine which safe for public,it should be affordable, should be user friendly and portable.|
+|Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and it should be portable.|
 
 
 ## Identify constraints
@@ -79,12 +82,12 @@ Based on the information gathered through interaction with client, initial surve
 
 2. The weight of machine should be less than 3 kilogram.
 
-3. The size of the machine should be less than 25x25x25.
+3. The size of the machine should be less than 25x25x25 cm.
 
 
 |Problem definition version  1.2|
 |:-----------------------------:|
-|Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25.|
+|Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and it should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.|
 
 
 
@@ -94,12 +97,12 @@ Based on the information gathered through interaction with client, initial surve
 
 2. It should interact with user by displaying messages.
 
-3. Game machine should get activated by some code or coin.
+3. Game machine should get activated by some code .
 
 
 |Problems definition version 1.3|
 |:-----------------------------:|
-|Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and game machine should get activated by some code.|
+|Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and it should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and game machine should get activated by some code.|
 
 ##  Problem Statement
 Design a game machine which is safe for public,it should be affordable,should be user friendly and portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm.At one attempt the player should play the game for only 10 min.It should interact with the user by displaying messages and it should get activated by some code.
