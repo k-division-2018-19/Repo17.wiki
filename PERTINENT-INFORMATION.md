@@ -40,7 +40,44 @@ Arduino Project Handbook is a beginner-friendly collection of electronics projec
 
 ![](https://images-eu.ssl-images-amazon.com/images/I/51rHS1opBPL.jpg)
 
+### Tutorials
+Tutorials on arduino @Arduino_Project_Hub
+![](http://blog.arduino.cc/wp-content/uploads/2013/07/Arduino_logo_pantone.png)
+https://www.arduino.cc/en/Tutorial/HomePage?from=Main.Tutorials
 
+#### Extra Links
+1.Arduino rock paper scissor game
+https://youtu.be/dyqY6foVHlk
+
+2.Chess robot
+https://youtu.be/NefiXZ7BCsE
+
+3.shooting game
+https://youtu.be/hSp-GUl2C6k
+
+4.A little arduino arcade game
+https://youtu.be/hSp-GUl2C6k
+
+5.Arduino shooting gun
+https://www.youtube.com/watch?v=-eAol3mhZas
+
+6.Reaction time game
+https://www.youtube.com/watch?v=R8cpxXmxgs0
+
+7.Arduino ping pong game
+https://www.youtube.com/watch?v=R8cpxXmxgs0
+
+8.Mobile retro game
+https://youtu.be/0Sk8tsyRRcU
+
+9.Game board
+https://youtu.be/iWmxBmxxAc4
+
+10.Gaming emulator
+https://www.instructables.com/id/Gaming-Emulator/
+
+
+## Some Existing Solutions
 
 There are certain examples of some gaming machines listed below:
   
@@ -107,6 +144,24 @@ A slot machine , known variously as a fruit machine , puggy ,the slots (Canadian
 |1.|springs and bearings|tranfers energy and bearings reduce friction while rolling|https://www.meineke.com/blog/types-of-springs-for-your-vehicle/|
 |2.|lever|to trigger the mechanical functions|http://cdn.shopify.com/s/files/1/2046/8557/products/Yellow-Octopus-Coin-Operated-Slot-Machine-Pokie-Money-Box_1024x1024.jpg?v=1533717177|
 
+### Working principle of Common components needed for the design:
 
+1.Connecting wires=>Depending upon the demands of the operations to be handled by the robot ,different types of connecting wires may be used.They are used to connect the different sections of the system.
+
+![](https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
+
+2.Power supply=> The robots need power to provide the voltage signals that make the motors turn, the sensors operate and the robot brain. The simplest way of doing so is to use batteries. ... Rechargeable batteries can be used to help this.
+![](https://images-na.ssl-images-amazon.com/images/I/71ecltR6HdL._SX425_.jpg)
+
+3.Arduino=>The Arduino Robot is the first official Arduino on wheels. The robot has two processors, one on each of its two boards. The Motor Board controls the motors, and the Control Board reads sensors and decides how to operate. Each of the boards is a full Arduino board programmable using the Arduino IDE
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg)
+
+4.Motor Driver=> Motor drivers acts as an interface between the motors and the control circuits. Motor require high amount of current whereas the controller circuit works on low current signals. So the function of motor drivers is to take a low-current control signal and then turn it into a higher-current signal that can drive a motor.
+
+![](https://playground.arduino.cc/uploads/Main/adafruit-motorshield2.jpg)
+
+
+COST OF OUR PRODUCT WILL BE AROUND: 3500 INR
 
 
