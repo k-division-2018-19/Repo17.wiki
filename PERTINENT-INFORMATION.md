@@ -8,7 +8,41 @@ The first recognized example of a game machine was unveiled by Dr. Edward Uhler 
 However, the first game system designed for commercial home use did not emerge until nearly three decades later, when Ralph Baer and his team released his prototype, the “Brown Box,” in 1967.
 
 ## Gaming machine.
-Gaming machines were being introduced in the man kind mainly for entertaining purpose  . The different types of gaming machines proved to be very helpful in making them stress free and healthy in their regular busy mode of life. There were many mental and physical efforts in establishing and developing the games which serve many purposes to make someone very active. There are certain examples of some gaming machines listed below:
+Gaming machines were being introduced in the man kind mainly for entertaining purpose  . The different types of gaming machines proved to be very helpful in making them stress free and healthy in their regular busy mode of life. There were many mental and physical efforts in establishing and developing the games which serve many purposes to make someone very active.
+ 
+## Sources Of Information
+
+### Youtube:
+#### An Introduction to the Arduino
+https://www.youtube.com/watch?v=CqrQmQqpHXc
+
+![](https://qph.fs.quoracdn.net/main-qimg-f388bbc7a3c848f45be39b4c6255e2ec.webp)
+Figure-About Arduino
+
+### Wikipedia
+#### Arduino is an open-source hardware and software company, project and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control both physically and digitally.
+
+### Instructables
+#### ARDUINO CLASS
+https://www.instructables.com/class/Arduino-Class/
+
+![](https://user-images.githubusercontent.com/47111298/52456916-49c40400-2b7d-11e9-9961-d175910a0296.PNG)
+
+### Books
+#### Beginning Arduino (Technology in Action)
+
+Using clear, easy-to-follow examples, Beginning Arduino (Technology in Action) reveals the software side of Arduino and explains how to write well-crafted sketches using the modified C language of Arduino. No prior programming experience is required! The downloadable sample programs featured in the book can be used as-is or modified to suit your purpose 
+
+![](https://images-na.ssl-images-amazon.com/images/I/51ebnq9HmxL._SX403_BO1,204,203,200_.jpg)
+
+#### Arduino Project Handbook: 25 Practical Projects to Get You Started
+Arduino Project Handbook is a beginner-friendly collection of electronics projects using the low-cost Arduino board. With just a handful of components, an Arduino, and a computer, you’ll learn to build and program everything from light shows to arcade games to an ultrasonic security system.
+
+![](https://images-eu.ssl-images-amazon.com/images/I/51rHS1opBPL.jpg)
+
+
+
+There are certain examples of some gaming machines listed below:
   
 
 ## 1. Arduino Controlled Pinball Machine:
@@ -72,23 +106,7 @@ A slot machine , known variously as a fruit machine , puggy ,the slots (Canadian
 |b.|mechanical| ||
 |1.|springs and bearings|tranfers energy and bearings reduce friction while rolling|https://www.meineke.com/blog/types-of-springs-for-your-vehicle/|
 |2.|lever|to trigger the mechanical functions|http://cdn.shopify.com/s/files/1/2046/8557/products/Yellow-Octopus-Coin-Operated-Slot-Machine-Pokie-Money-Box_1024x1024.jpg?v=1533717177|
- 
 
-## Reference :
-1.https://youtu.be/NefiXZ7BCsE
-2.https://youtu.be/dyqY6foVHlk
-3.https://youtu.be/EELLFGi0vMk
-4.https://youtu.be/hSp-GUl2C6k
-5.https://youtu.be/zj-x_yfDfUQ
-6.https://youtu.be/iWmxBmxxAc4
-7.https://youtu.be/0Sk8tsyRRcU
-8.https://www.instructables.com/id/Gaming-Emulator/
-9.https://www.instructables.com/id/DIY-Home-Arcade-Machine/
-10.https://www.youtube.com/watch?v=wlBDWM9Ci3A
-11.https://www.hackster.io/user875241880/arduino-controlled-game-pong-bot-vs-human-2e91fd
-12.https://www.hackster.io/GordPayne/arduino-ping-pong-ball-cannon-3c1fdd
-13.http://www.arcadegamingmachines.com/product-category.aspx?catid=3
-14.www.hackster.io
-15.techcrunch.com
+
 
 
