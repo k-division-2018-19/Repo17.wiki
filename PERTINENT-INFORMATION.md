@@ -45,7 +45,7 @@ Tutorials on arduino @Arduino_Project_Hub
 ![](http://blog.arduino.cc/wp-content/uploads/2013/07/Arduino_logo_pantone.png)
 https://www.arduino.cc/en/Tutorial/HomePage?from=Main.Tutorials
 
-#### Extra Links
+## Game machines examples
 1.Arduino rock paper scissor game
 https://youtu.be/dyqY6foVHlk
 
@@ -146,11 +146,13 @@ A slot machine , known variously as a fruit machine , puggy ,the slots (Canadian
 
 ### Working principle of Common components needed for the design:
 
-1.Connecting wires=>Depending upon the demands of the operations to be handled by the robot ,different types of connecting wires may be used.They are used to connect the different sections of the system.
+####1.Connecting wires=>
+Depending upon the demands of the operations to be handled by the robot ,different types of connecting wires may be used.They are used to connect the different sections of the system.
 
 ![](https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
 
-2.Power supply=> The robots need power to provide the voltage signals that make the motors turn, the sensors operate and the robot brain. The simplest way of doing so is to use batteries. ... Rechargeable batteries can be used to help this.
+####2.Power supply=> 
+The robots need power to provide the voltage signals that make the motors turn, the sensors operate and the robot brain. The simplest way of doing so is to use batteries. ... Rechargeable batteries can be used to help this.
 ![](https://images-na.ssl-images-amazon.com/images/I/71ecltR6HdL._SX425_.jpg)
 
 3.Arduino=>The Arduino Robot is the first official Arduino on wheels. The robot has two processors, one on each of its two boards. The Motor Board controls the motors, and the Control Board reads sensors and decides how to operate. Each of the boards is a full Arduino board programmable using the Arduino IDE
@@ -162,6 +164,6 @@ A slot machine , known variously as a fruit machine , puggy ,the slots (Canadian
 ![](https://playground.arduino.cc/uploads/Main/adafruit-motorshield2.jpg)
 
 
-COST OF OUR PRODUCT WILL BE AROUND: 3500 INR
+### Cost of the product will be between Rs 2000 and Rs 4000.
 
 
