@@ -21,7 +21,7 @@
 |10.For how long player can play game at one attempt?|for 10 min|function|
 |11.How it should interact with player?|By displaying messages|function|
 |12.How game machine should get activated?|By code|functions|
-|13.How many players can play this game?|It should be played by pair of peoples that is either 2 people or 5 people|functions|
+|13.How many players can play this game?|It should be played by pair of peoples that is either 2 people or 4 people|functions|
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 
