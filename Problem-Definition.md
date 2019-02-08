@@ -32,7 +32,7 @@
 |:-------------------------------|:-----------| 
 |1. Game machine should not be heavy.|Its weight should be less than 3 kg.|
 |2. The machine should be affordable.|Cost of machine should be less than Rs. 4000.|
-|3. The game should be played by multi players|It should be played by 2 peoples.|
+|3. The game should be multi players based.|It should be played by 2 peoples.|
 
 
 ## Identify client’s objectives:-
