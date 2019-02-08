@@ -2,7 +2,7 @@
 1. Nandita Malakar
 2. Nidhi Kumari
 3. Nihar Bagewadi
-4. Prajwal
+4. Prajwal Savagavi.
 
 
 ## Questions asked to clients for arriving at objectives, functions and constraints
