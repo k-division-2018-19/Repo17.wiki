@@ -146,27 +146,33 @@ A slot machine , known variously as a fruit machine , puggy ,the slots (Canadian
 
 ## Working principle of Common components needed for the design:
 
-1.Connecting wires=>
+1. Connecting wires=>
 Depending upon the demands of the operations to be handled by the robot ,different types of connecting wires may be used.They are used to connect the different sections of the system.
 
 ![](https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
 
-2.Power supply=> 
+2. Power supply=> 
 The robots need power to provide the voltage signals that make the motors turn, the sensors operate and the robot brain. The simplest way of doing so is to use batteries. ... Rechargeable batteries can be used to help this.
 ![](https://images-na.ssl-images-amazon.com/images/I/71ecltR6HdL._SX425_.jpg)
 
-3.Arduino=>The Arduino Robot is the first official Arduino on wheels. The robot has two processors, one on each of its two boards. The Motor Board controls the motors, and the Control Board reads sensors and decides how to operate. Each of the boards is a full Arduino board programmable using the Arduino IDE
+3. Arduino=>The Arduino Robot is the first official Arduino on wheels. The robot has two processors, one on each of its two boards. The Motor Board controls the motors, and the Control Board reads sensors and decides how to operate. Each of the boards is a full Arduino board programmable using the Arduino IDE
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg)
 
-4.Motor Driver=> Motor drivers acts as an interface between the motors and the control circuits. Motor require high amount of current whereas the controller circuit works on low current signals. So the function of motor drivers is to take a low-current control signal and then turn it into a higher-current signal that can drive a motor.
+4. Motor Driver=> Motor drivers acts as an interface between the motors and the control circuits. Motor require high amount of current whereas the controller circuit works on low current signals. So the function of motor drivers is to take a low-current control signal and then turn it into a higher-current signal that can drive a motor.
 
 ![](https://www.robotshop.com/media/catalog/product/cache/image/380x380/9df78eab33525d08d6e5fb8d27136e95/2/a/2a-dc-motor-driver-arduino-shield_1.jpg)
 
 
-5.Servo Motor=> A servomotor is a closed-loop servomechanism that uses position feedback to control its motion and final position. The input to its control is a signal (either analogue or digital) representing the position commanded for the output shaft. 
+5. Servo Motor=> A servomotor is a closed-loop servomechanism that uses position feedback to control its motion and final position. The input to its control is a signal (either analogue or digital) representing the position commanded for the output shaft. 
 
 ![](https://www.elprocus.com/wp-content/uploads/2017/01/DC-Motor-1.png)
+
+6. IR sensor=> An infrared  sensor circuit is one of the basic and popular sensor module in an electronic device. This sensor is analogous to human’s visionary senses, which can be used to detect obstacles and it is one of the common applications in real time.This circuit comprises of the following components.
+
+![](https://images-na.ssl-images-amazon.com/images/I/61gbfMxD%2BrL._SX342_.jpg)
+
+
 ## 
 
 ### Cost of the product will be between Rs 2000 and Rs 4000.
