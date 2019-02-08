@@ -26,7 +26,7 @@
 |12.How game machine should get activated?|By code|functions|
 
 
-## Obtain the information through basic survey and customer interaction and arrive at requirements
+## Obtain the information through basic survey and customer interaction and arrive at requirements.
 
 |Observation and from Lit. survey|Requirements|
 |:-------------------------------|:-----------| 
