@@ -50,10 +50,10 @@
 Priority among various objectives is set through a technique called Pair-wise Comparison             Chart (PCC) 
 
 |Objectives|safety|user friendly|multiplayer|Portable|Score|
-|:---------|:---------------:|:---:|:---------:|:-------:|:----:|:----:|
+|:---------|:-----|:------------|:----------|:-------|:----|
 |safety|***|1|1|1|3|
 |user friendly|0|***|1|1|2|
-|multiplayer| 0|0 |***1|1|
+|multiplayer| 0|0 |***|1|1|
 |Portable|0|0|0|***|0|
 
 
@@ -106,5 +106,5 @@ Based on the information gathered through interaction with client, initial surve
 |Design a game machine which is safe for public and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm. At one attempt the player should play the game for only 10 min.It should interact with players by giving indication of completion or beginning of game through a beep. The game machine should get activated by code or coin and maximum 3 chances should be given to players for clearing a particular level of game.|
 
 ##  Problem Statement
-Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm. At one attempt the player should play the game for only 10 min.It should interact with players by giving indication of completion or beginning of game through a beep. The game machine should get activated by code or coin and maximum 3 chances should be given to players for clearing a particular level of game.|
+Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 3 kilogram and size of the machine should be less than 25x25x25 cm. At one attempt the player should play the game for only 10 min.It should interact with players by giving indication of completion or beginning of game through a beep. The game machine should get activated by code or coin and maximum 3 chances should be given to players for clearing a particular level of game.
 
