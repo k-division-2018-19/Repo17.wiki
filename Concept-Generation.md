@@ -15,7 +15,7 @@ Design a game machine which is safe for public, affordable and user friendly.Gam
 
 ## BLACK BOX representation
 
-
+![bb1](https://user-images.githubusercontent.com/47114733/52911114-83a3b180-32c5-11e9-93e4-023f44e5b0b0.png)
 
 ## FUNCTIONS
 1.	Activation of game
