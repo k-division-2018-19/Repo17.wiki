@@ -10,7 +10,7 @@ Design a game machine which is safe for public, affordable and user friendly.Gam
 |INPUTS|OUTPUTS|
 |:-----|:------|
 |1. Power supply (electrical energy)|Working of game machine components (electrical energy) ,beep sound (sound energy), led lights (light energy)|
-|2.Drop a coin to start a game (material)|display winner (material)|
+|2.Drop a coin to start a game (material)|Display scoreboard (material)|
 |3. Controls (data)| Displaying moves in game (data)|
 
 ## BLACK BOX representation
