@@ -7,6 +7,12 @@ Problem Definition: Design a game machine which is safe for public, affordable a
 2.2:## **List the inputs,outputs of the system and represent black box model.**
 
                Inputs                                                    Outputs
-           1. Power Supply
+           1. Power Supply                                             1. 
            (electrical energy)
+
+        2.Drop a coin to start the game
+              (material)
+
+             3.  Controls
+                (data)
 
