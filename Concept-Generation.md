@@ -29,7 +29,7 @@ Design a game machine which is safe for public, affordable and user friendly.Gam
 
 
 ## Glass box representation of the system in terms of FUNCTIONAL BLOCK
-
+![screenshot 11](https://user-images.githubusercontent.com/47136873/52911231-1133d100-32c7-11e9-900e-f07b9854faa4.png)
 
 
 ## MORPHOLOGICAL CHART
