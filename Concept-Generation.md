@@ -24,7 +24,8 @@ Design a game machine which is safe for public, affordable and user friendly.Gam
 
 
 ## FUNCTIONAL TREE
-![1](https://user-images.githubusercontent.com/47136873/52911166-47bd1c00-32c6-11e9-8068-86e2040d682a.png)
+![screenshot 24](https://user-images.githubusercontent.com/47111298/53003293-a87a5f00-3454-11e9-80c8-de86c16fb9b6.png)
+
 
 
 
