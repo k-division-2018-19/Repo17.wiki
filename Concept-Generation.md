@@ -18,9 +18,12 @@ Design a game machine which is safe for public, affordable and user friendly.Gam
 ![bb1](https://user-images.githubusercontent.com/47114733/52911114-83a3b180-32c5-11e9-93e4-023f44e5b0b0.png)
 
 ## FUNCTIONS
-1.	Activation of game
-2.	Game process
-3.	Display results
+1. At one attempt the player can play game for only 10 min.
+
+2. It should interact with players by giving indication of completion or beginning of game through a beep.
+
+3. Game machine should get activated by coin.
+4. Maximum 3 chances should be given to players for clearing a particular level of game.
 
 
 ## FUNCTIONAL TREE
