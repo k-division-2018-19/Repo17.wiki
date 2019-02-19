@@ -45,7 +45,7 @@ Design a game machine which is safe for public, affordable and user friendly.Gam
 |Displays result| Visual screen| Audio| |
 
 ## Concept 1
-
+![design](https://user-images.githubusercontent.com/47136873/52998206-b629e780-3448-11e9-9224-89b6aed927db.jpeg)
 
 ## Concept 2
 
