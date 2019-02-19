@@ -52,7 +52,7 @@ Design a game machine which is safe for public, affordable and user friendly.Gam
 
 
 ## Concept 3
-![game image](https://user-images.githubusercontent.com/47111298/52968878-9e188080-33d4-11e9-9057-66f16960a527.jpeg)
+![x](https://user-images.githubusercontent.com/47136873/53002113-ee81f380-3451-11e9-9a57-d37de575be87.jpeg)
 
 
 ## Concept 4
