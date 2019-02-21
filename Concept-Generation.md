@@ -1,7 +1,7 @@
 ## PROBLEM DEFINITION
 
 
-Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 9 kilogram and size of the machine should be less than 1.5x1.5x1.5 m. At one attempt the player should play the game for only 10 min.It should interact with players by giving indication of completion or beginning of game through a beep. The game machine should get activated by code or coin and maximum 3 chances should be given to players for clearing a particular level of game.
+Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 9 kilogram and size of the machine should be less than 1.5x1.5x1.5 m. At one attempt the player should play the game for only 3 min.It should interact with players by giving indication of completion or beginning of game through a beep. The game machine should get activated by code or coin and maximum 3 chances should be given to players for clearing a particular level of game.
 
 
 ## List the inputs,outputs of the system 
@@ -40,13 +40,13 @@ Design a game machine which is safe for public, affordable and user friendly.Gam
 
 ## MORPHOLOGICAL CHART
 
-|Functions|Mean 1|Mean 2|Mean 3|
-|:--------|:-----|:-----|:-----|
-|Detecting entered coin| IR sensor| Proximity sensor|Light sensor|
-|Activation of game| LED display| Beep sound| Analog Display|
-|Setting difficulty level|Touch sensors| Difficulty buttons|Timer |
-|Game controls| Code-fed mechanism| Gaming console| |
-|Displays result| Visual screen| Audio| |
+|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|:--------|:-----|:-----|:-----|:-----|
+|Detecting entered coin| IR sensor|Proximity sensor|Light sensor|Ultrasonic sensors|
+|Activation of game| LED display|Beep sound| Analog Display|music sound|
+|Setting difficulty level|Difficulty buttons| Touch sensor|Regulator switch|Sliding switch|
+|Game controls|Laser gun| Gaming console|toy gun|Game pad |
+|Displays result| Visual screen| Audio|mobile screen|Amoled display |
 
 ## Concept 1
 ![design](https://user-images.githubusercontent.com/47136873/52998206-b629e780-3448-11e9-9224-89b6aed927db.jpeg)
