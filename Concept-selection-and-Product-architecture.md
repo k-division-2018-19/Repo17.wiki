@@ -1,5 +1,5 @@
 
-##JUSTIFICATION OF PUGH CHART
+### JUSTIFICATION OF PUGH CHART
 |Design idea no.|Objective|Score given|Justification|
 |:---------------|:---------------|:-----------|:---------|
 |1| Safety |18|It is safe because it uses laser light to hit the object and no physical components which may harm the user.|
