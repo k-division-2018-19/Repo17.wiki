@@ -46,9 +46,9 @@ Design a game machine which is safe for public, affordable and user friendly.Gam
 |:--------|:-----|:-----|:-----|:-----|
 |Detecting entered coin| IR sensor|Proximity sensor|Light sensor|Ultrasonic sensors|
 |Activation of game| LED display|Beep sound| Analog Display|music sound|
-|Setting difficulty level|Difficulty buttons| Touch sensor|Regulator switch|Sliding switch|
-|Game controls|Laser gun| Gaming console|toy gun|Game pad |
-|Displays result| Visual screen| Audio | mobile screen |Amoled display |
+|Setting difficulty level| Difficulty buttons| Touch sensor| Regulator switch |Sliding switch|
+|Game controls|Laser gun| Gaming console|Toy gun|Game pad |
+|Displays result| Visual screen| Audio | Mobile screen |Amoled display |
 
 ## Concept 1
 ![design](https://user-images.githubusercontent.com/47136873/52998206-b629e780-3448-11e9-9224-89b6aed927db.jpeg)
