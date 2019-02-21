@@ -42,6 +42,10 @@ The concept selected through PUGH chart is design 1.
 | | Portability|-6|The components used are slightly heavy compared to datum |
 | |Multiplayer|-5| Slightly inconvenient for 2 people to play.|
 
+## Function tree
+
+![screenshot 25](https://user-images.githubusercontent.com/47111298/53162060-4145e180-35f1-11e9-8cf9-e8aa31b8d4e2.png)
+
 ## Functions and Sub-Function
 
 |Function|SubFunction|
@@ -58,6 +62,8 @@ The concept selected through PUGH chart is design 1.
 | |Display winner for new high score|
 
 ## Clustering the system
+
+![screenshot 30](https://user-images.githubusercontent.com/47111298/53162061-4145e180-35f1-11e9-9d8d-27d1297c5c87.png)
 
 ## Subsystem identified:
 1.	Input unit
