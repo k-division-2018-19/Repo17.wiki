@@ -6,9 +6,7 @@
 | |User friendly|0|Since it is as easy to use as datum.|
 ||Portability|6|The components used in this design are lighter than that of datum.|
 ||Multiplayer|5|Two people can play this game easily.|
-|2|Safety| The components used in this design are lighter than that of datum.|
-The components used in this design are lighter than that of datum.|
-9|It is safer than the datum as touch sensors are used in design 2 while the datum uses regulator switch.|
+|2||Safety| |9|It is safer than the datum as touch sensors are used in design 2 while the datum uses regulator switch.|
 || User friendly|0| Since it is as easy to use as datum.|
 ||Portability|6| The components used in this design are lighter than that of datum.|
 ||Multiplayer|-5|Slightly inconvenient for 2 people to play.|
