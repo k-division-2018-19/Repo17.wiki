@@ -14,7 +14,7 @@ The components used in this design are lighter than that of datum.|
 ||Multiplayer|-5|Slightly inconvenient for 2 people to play.|
 |3|Safety|DATUM|-|
 
-||User friendly |DATUM|-|
+||User friendly||DATUM|-|
 ||Portability|DATUM|-|
 ||Multilayer|DATUM|-|
 |4|Safety|0|Since it is as safe as the datum the score is assigned as 0|
