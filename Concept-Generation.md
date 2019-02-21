@@ -27,14 +27,16 @@ Design a game machine which is safe for public, affordable and user friendly.Gam
 
 
 ## FUNCTIONAL TREE
-![screenshot 24](https://user-images.githubusercontent.com/47111298/53003293-a87a5f00-3454-11e9-80c8-de86c16fb9b6.png)
+![screenshot 25](https://user-images.githubusercontent.com/47111298/53156846-3fc2ec00-35e6-11e9-95b6-ee0572dc03c1.png)
+
+
 
 
 
 
 ## Glass box representation of the system in terms of FUNCTIONAL BLOCK
 
-![screenshot 13](https://user-images.githubusercontent.com/47111298/52917508-5df0c980-3312-11e9-95c3-67ad3a558fda.png)
+![screenshot 31](https://user-images.githubusercontent.com/47111298/53156848-405b8280-35e6-11e9-81e4-57c382742888.png)
 
 
 
