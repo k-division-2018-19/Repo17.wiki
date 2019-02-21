@@ -1,7 +1,7 @@
 ## PROBLEM DEFINITION
 
 
-Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 9 kilogram and size of the machine should be less than 1.5x1.5x1.5 m. At one attempt the player should play the game for only 3 min.It should interact with players by giving indication of completion or beginning of game through a beep. The game machine should get activated by code or coin and maximum 3 chances should be given to players for clearing a particular level of game.
+Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 5 kilogram and size of the machine should be less than 1.5x1.5x1.5 m. At one attempt the player should play the game for only 3 min.It should interact with players by giving indication of completion or beginning of game through a beep. The game machine should get activated by code or coin and maximum 3 chances should be given to players for clearing a particular level of game.
 
 
 ## List the inputs,outputs of the system 
@@ -18,7 +18,7 @@ Design a game machine which is safe for public, affordable and user friendly.Gam
 ![bb1](https://user-images.githubusercontent.com/47114733/52911114-83a3b180-32c5-11e9-93e4-023f44e5b0b0.png)
 
 ## FUNCTIONS
-1. At one attempt the player can play game for only 10 min.
+1. At one attempt the player can play game for only 3 min.
 
 2. It should interact with players by giving indication of completion or beginning of game through a beep.
 
