@@ -20,6 +20,8 @@
 |Total| |29|10|0|-18|
 
 The concept selected through PUGH chart is design 1.
+## Design 1
+![s3](https://user-images.githubusercontent.com/47136873/53227998-e4f0c980-36a5-11e9-934e-f324f6bf1755.jpeg)
 
 ## JUSTIFICATION OF PUGH CHART
 
