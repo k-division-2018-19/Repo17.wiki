@@ -77,19 +77,26 @@ The concept selected through PUGH chart is design 1.
 
 |  |Activation unit| Processing unit |Displaying unit|
 |:-|:--------------|:----------------|:--------------|
-|Material interaction|1|0|0|
+|Material interaction|0|0|0|
 |Energy interaction|0|0|0|
 |Data interaction|1|0|0|
 |Spatial interaction|0|0|0|
+
+When the coin is entered the Input unit sends signal to activation unit to activate the game.
+
+
 
 #### 2. Activation unit
 
 |  |Input unit | Processing unit |Displaying unit|
 |:-|:----------|:----------------|:--------------|
-|Material interaction|1|0|0|
+|Material interaction|0|0|0|
 |Energy interaction|0|0|0|
 |Data interaction|1|1|0|
 |Spatial interaction|0|0|0|
+
+Activation unit receives signal(data) from input unit to activate the game. Then activation unit will set game difficulty level then it will pass further control to processing unit.
+
 
 #### 3. Processing unit
 
@@ -100,6 +107,9 @@ The concept selected through PUGH chart is design 1.
 |Data interaction|0|1|1|
 |Spatial interaction|0|0|0|
 
+Processing unit will receive game difficulty level (data) from activation unit so that it can actuate the game by giving signals through led light, start the timer and then give indication of termination of game through led light(signal).
+
+
 #### 4. Displaying unit 
 
 |  | Input unit |Activation unit| Processing unit | 
@@ -109,7 +119,7 @@ The concept selected through PUGH chart is design 1.
 |Data interaction|0|0|1|
 |Spatial interaction|0|0|0|
 
-
+Displaying unit will receive game termination signal(data) from processing unit so that it can compute the score and display players score on scoreboard. 
 
 
 
