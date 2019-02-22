@@ -51,12 +51,12 @@ Design a game machine which is safe for public, affordable and user friendly.Gam
 |Displays result| Visual screen| Audio | Mobile screen |Amoled display |
 
 ## Concept 1
-![design](https://user-images.githubusercontent.com/47136873/52998206-b629e780-3448-11e9-9224-89b6aed927db.jpeg)
+
 
 ## Concept 2
 
 
-![new](https://user-images.githubusercontent.com/47136873/53005952-4e7c9800-345a-11e9-9e8a-a63bd026766d.jpeg)
+![s2](https://user-images.githubusercontent.com/47136873/53227984-dd312500-36a5-11e9-93c1-fa51067709e3.jpeg)
 
 
 ## Concept 3
