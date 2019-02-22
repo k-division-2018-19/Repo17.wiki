@@ -1,4 +1,14 @@
-## Prioritized objectives and their weightage:
+## Prioritized objectives 
+
+1.Safety
+
+2.User friendly
+
+3.Portability
+
+4.Multiplayers
+
+## weightage for the objectives :
 |Objectives|Weightage|
 |:---------|:--------|
 |Safety|9 |
