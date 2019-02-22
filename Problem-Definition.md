@@ -93,11 +93,12 @@ Based on the information gathered through interaction with client, initial surve
 
 ## Establish functions 
 
-1. At one attempt the player can play game for only 10 min.
+1. Game machine should get activated by coin.
 
 2. It should interact with players by giving indication of completion or beginning of game through a beep.
 
-3. Game machine should get activated by code or coin.
+3. At one attempt the player is allowed to play game for only 10 min.
+
 4. Maximum 3 chances should be given to players for clearing a particular level of game.
 
 
