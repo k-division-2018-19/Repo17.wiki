@@ -22,9 +22,9 @@ Design a game machine which is safe for public, affordable and user friendly.Gam
 
 2. It should interact with players by giving indication of completion or beginning of game through a beep.
 
-3. At one attempt the player should play the game for only 3 min.
+3. Maximum 3 chances should be given to players for clearing a particular level of game.
 
-4. Maximum 3 chances should be given to players for clearing a particular level of game.
+4. At one attempt the player should play the game for only 3 min.
 
 
 ## FUNCTIONAL TREE
