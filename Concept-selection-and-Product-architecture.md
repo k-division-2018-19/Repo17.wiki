@@ -62,15 +62,14 @@ The concept selected through PUGH chart is design 1.
 
 |Function|SubFunction|
 |:-------|:----------|
-|1.Triggering of the game|Ask user to enter the coin|
+|1.Activation of the game|Ask user to enter the coin|
 | |Indication of coin entered|
 | |Activate game through beep sound|
-|2.Game process|set difficulty level through user input|
-| | Actuate the game by indicating green led light |
+|2.Interaction with players|Actuate the game by indicating green led light.|
 | | Start the timer when the game is actuated|
 | | Indicate termination of game through red led light.|
-|3.Display result| Calculate the score|
-| |Display the score|
+|3. Setting difficulty level|Ask user to select difficulty as easy, medium, hard.|
+|4.Displaying result| Calculate and display the score|
 | |Display winner for new high score|
 
 ## Clustering the system
