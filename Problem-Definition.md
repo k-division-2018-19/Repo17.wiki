@@ -22,7 +22,7 @@
 |8.What can be the size of the game machine?|Around 1.5x1.5x1.5 m|constraint|
 |9.What could be the shape of machine?|It should be cuboidal.|constraint| 
 |10.How the game should be handled?(manually or automatically)|It should be handled manually.|constraint|
-|11.For how long player can play game at one attempt?|For 10 min.|function|
+|11.For how long player can play game at one attempt?|For 3 min.|function|
 |12.How it should interact with players?|Indication of completion or beginning of game through a beep.|function|
 |13.How game machine should get activated?|By code or coin.|functions|
 |14.What should be the no. of chances given to players for clearing a particular level of game?|maximum 3 chances|functions|
@@ -78,7 +78,7 @@ Based on the information gathered through interaction with client, initial surve
 
 1. The cost of machine should be less than 4000 Rupees.
 
-2. The weight of machine should be less than 9 kilogram.
+2. The weight of machine should be less than 5 kilogram.
 
 3. The size of the machine should be less than 1.5x1.5x1.5 m.
 
@@ -97,15 +97,15 @@ Based on the information gathered through interaction with client, initial surve
 
 2. It should interact with players by giving indication of completion or beginning of game through a beep.
 
-3. At one attempt the player is allowed to play game for only 10 min.
+3. At one attempt the player is allowed to play game for only 3 min.
 
 4. Maximum 3 chances should be given to players for clearing a particular level of game.
 
 
 |Problems definition version 1.3|
 |:-----------------------------:|
-|Design a game machine which is safe for public and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 9 kilogram and size of the machine should be less than 1.5x1.5x1.5 m. At one attempt the player should play the game for only 10 min.It should interact with players by giving indication of completion or beginning of game through a beep. The game machine should get activated by code or coin and maximum 3 chances should be given to players for clearing a particular level of game.|
+|Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should weigh less than 5 kilogram and size of the machine should be less than 1.5x1.5x1.5 m. At one attempt the player should play the game for only 3 min.It should interact with players by giving indication of completion or beginning of game through a beep. The game machine should get activated by code or coin and maximum 3 chances should be given to players for clearing a particular level of game.|
 
 ##  Problem Statement
-Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 9 kilogram and size of the machine should be less than 1.5x1.5x1.5 m. At one attempt the player should play the game for only 10 min.It should interact with players by giving indication of completion or beginning of game through a beep. The game machine should get activated by code or coin and maximum 3 chances should be given to players for clearing a particular level of game.
+Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should weigh less than 5 kilogram and size of the machine should be less than 1.5x1.5x1.5 m. At one attempt the player should play the game for only 3 min.It should interact with players by giving indication of completion or beginning of game through a beep. The game machine should get activated by code or coin and maximum 3 chances should be given to players for clearing a particular level of game.
 
