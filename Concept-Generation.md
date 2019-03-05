@@ -1,7 +1,7 @@
 ## PROBLEM DEFINITION
 
 
-Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 5 kilogram and size of the machine should be less than 1.5x1.5x1.5 m. At one attempt the player should play the game for only 3 min.It should interact with players by giving indication of completion or beginning of game through a beep. The game machine should get activated by code or coin and maximum 3 chances should be given to players for clearing a particular level of game.
+Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 5 kilogram and size of the machine should be less than 1.5x1.5x1.5 m. The game machine should get activated by coin. It should interact with players by giving indication of completion or beginning of game through a beep. Game difficulty should be set by players as easy, medium, hard and it should display result or scores of players.
 
 
 ## List the inputs,outputs of the system 
@@ -22,9 +22,9 @@ Design a game machine which is safe for public, affordable and user friendly.Gam
 
 2. It should interact with players by giving indication of completion or beginning of game through a beep.
 
-3. Maximum 3 chances should be given to players for clearing a particular level of game.
+3. Game difficulty should be set by players.
 
-4. At one attempt the player should play the game for only 3 min.
+4. Displaying result or score of the players
 
 
 ## FUNCTIONAL TREE
