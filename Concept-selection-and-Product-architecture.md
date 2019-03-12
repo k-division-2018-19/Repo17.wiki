@@ -56,7 +56,7 @@ The concept selected through PUGH chart is design 1.
 
 ## Function tree
 
-![screenshot 25](https://user-images.githubusercontent.com/47111298/53162060-4145e180-35f1-11e9-8cf9-e8aa31b8d4e2.png)
+![screenshot 34](https://user-images.githubusercontent.com/47111298/53787689-b2688b80-3f45-11e9-956e-1601723aa45f.png)
 
 ## Functions and Sub-Function
 
