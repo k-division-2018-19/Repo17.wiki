@@ -74,7 +74,7 @@ The concept selected through PUGH chart is design 1.
 
 ## Clustering the system
 
-![screenshot 30](https://user-images.githubusercontent.com/47111298/53162061-4145e180-35f1-11e9-9d8d-27d1297c5c87.png)
+![Subsystems chart](https://user-images.githubusercontent.com/47136873/54214856-fbec4400-450c-11e9-9dd9-2c39e489a6da.png)
 
 ## Subsystem identified:
 1.	Input unit
