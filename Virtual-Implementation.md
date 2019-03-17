@@ -7,3 +7,6 @@
 |1|IR SENSORS|-|IR Obstacle avoider sensor| 1|
 |2|LED LIGHTS|-|BLINKING LED| 4|
 |3|CONNECTING WIRES|-|-|-|
+
+
+## FLOW CHART
