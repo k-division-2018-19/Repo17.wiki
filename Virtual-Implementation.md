@@ -14,3 +14,4 @@
 
 ## CIRCUIT DIAGRAM
 
+![Circuit Diagram](https://user-images.githubusercontent.com/47114733/54495079-a8ac3400-4906-11e9-9089-40e58f2eca0c.png)
