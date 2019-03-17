@@ -33,7 +33,24 @@
 
 ## BILL OF MATERIALS
 
+|SI.No.|Part name|Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed|
+|------|---------|--------------------------------------|----------------------|-----------------|------------------------------|
+|1|Micro controller| Arduino mega|AT2560|1|-|
+|2|Container|Acrylic sheet|60.96 x 45.72 x 60.96 cm|-|Cutting and bending|
+|3|Micro servo motor|-|5 gm-cm,360|6|-|
+|4|Photoresistor|LDR|-|-|-|-|
+|5|Resistor|-|10k ohm|-|-|
+|6|Electrolytic capacitor|-|1uF/50V|1|-|
+|7|Capacitor ceramic|-|100nF|1|-|
+|8|Breadboard|-|-|1|-|
+|9|Connecting wires|-|-|-|-|
+|10|Voltage regulator|-|5V|-|-|
+
+
 ## FLOW CHART
+
+![Screenshot (53)](https://user-images.githubusercontent.com/47111298/54496713-9b984080-4918-11e9-8177-7ce591dc3af3.png)
+
 
 ## CIRCUIT DIAGRAM
 
@@ -43,9 +60,25 @@
 
 ## 3D MODEL
 
+
+![Screenshot (58)](https://user-images.githubusercontent.com/47111298/54496696-87ecda00-4918-11e9-89af-f70db8c67789.png)
+
+
 ## BILL OF MATERIALS
 
+ |SI.No.|Part name|Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed|
+ |------|---------|--------------------------------------|----------------------|-----------------|-----------------------------|
+|1|Micro controller| Arduino mega|AT2560|1|-|
+|2|LCD display screen|-|16x2|1|-|
+|3|Breadboard|-|-|1|-|
+|4|Potentiometer|-|10k ohm|1|-|
+|5|Connecting wires|-|-|-|-|
+|6|Resistor|-|10k ohm|-|-|
+
+
 ## FLOW CHART
+
+![Screenshot (54)](https://user-images.githubusercontent.com/47111298/54496684-668bee00-4918-11e9-9712-e2d00b8a9a79.png)
 
 ## CIRCUIT DIAGRAM
 
