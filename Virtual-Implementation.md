@@ -2,9 +2,8 @@
 ## 3D MODEL
 ## BILL OF MATERIALS
 
-|Sl.No.|Part name|Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed|
- |------|---------|-------------------------------|----------------------|-----------------|-----------------------------------|
-
+ |SI.No.|Part name|Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed|
+ |------|---------|--------------------------------------|----------------------|-----------------|-----------------------------|
 |1|Micro controller| Arduino mega|AT2560|1|-|
 |2|LCD display screen|-|16x2|1|-|
 |3|Breadboard|-|-|1|-|
