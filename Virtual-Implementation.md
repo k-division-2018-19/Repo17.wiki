@@ -44,6 +44,8 @@
 
 ![](https://user-images.githubusercontent.com/47138423/54539000-56791a80-49bb-11e9-8ae1-1c76603c2ac7.png)
 
+![](https://user-images.githubusercontent.com/47138423/54539189-a8ba3b80-49bb-11e9-93f4-c673e0dc6a07.png)
+
 # **SUBSYSTEM 3**:**PROCESSING UNIT**
 
 ## 3D MODEL
