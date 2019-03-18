@@ -1,5 +1,7 @@
 # **SUBSYSTEM 1**:**INPUT UNIT**
 ## 3D MODEL
+![Input unit](https://user-images.githubusercontent.com/47136873/54503384-06676d00-4955-11e9-99b7-c4767ab52102.png)
+
 ## BILL OF MATERIALS
 
  |SI.No.|Part name|Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed|
