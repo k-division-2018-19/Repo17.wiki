@@ -30,7 +30,12 @@
 ## BILL OF MATERIALS
 
 ## FLOW CHART
-
+ |SI.No.|Part name|Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed|
+ |------|---------|--------------------------------------|----------------------|-----------------|-----------------------------|
+|1|Microcontroller|Aurdino Mega |2560 R3|-|-|
+|2| speaker|piezo speaker|2.048Hz,12mm|1|-|
+|3| switches|mini push button|-|3|-|
+|4| resistors|-|1kohm|6|-|
 ## CIRCUIT DIAGRAM
 
 
