@@ -38,7 +38,7 @@
 
 ## FLOWCHART
 
-
+![](https://user-images.githubusercontent.com/47138423/54538789-e9658500-49ba-11e9-8299-8e1b5259f199.png)
 
 ## CIRCUIT DIAGRAM
 
