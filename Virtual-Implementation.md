@@ -6,6 +6,10 @@
  |------|---------|-------------------------------|----------------------|-----------------|-----------------------------------|
 
 |1|Micro controller| Arduino mega|AT2560|1|-|
+|2|IR SENSORS|-|IR Obstacle avoider sensor| 1|-|
+|3|LED LIGHTS|-|BLINKING LED| 4|-|
+|4|CONNECTING WIRES|-|-|-|-|
+
 
 ## FLOW CHART
 ![Flow chart](https://user-images.githubusercontent.com/47114733/54494926-3f77f100-4905-11e9-9ad6-0e2dbbdfb535.png)
