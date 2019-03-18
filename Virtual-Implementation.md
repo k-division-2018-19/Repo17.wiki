@@ -3,12 +3,12 @@
 ## BILL OF MATERIALS
 
 |SI.No.|Part name|Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed|
- |------|---------|--------------------------------------|----------------------|-----------------|-----------------------------|
+ |------|---------|-------------------------------|----------------------|-----------------|-----------------------------|
 
 |1|IR SENSORS|-|IR Obstacle avoider sensor|1|-|
 |2|Micro controller| Arduino mega|AT2560|1|-|
 |3|LED LIGHTS|-|BLINKING LED| 4|-|
-|4|CONNECTING WIRES|-|-|-|
+|4|CONNECTING WIRES|-|-|-|-|
 
 
 ## FLOW CHART
