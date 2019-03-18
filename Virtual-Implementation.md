@@ -5,11 +5,11 @@
  |SI.No.|Part name|Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed|
  |------|---------|--------------------------------------|----------------------|-----------------|-----------------------------|
 |1|Micro controller| Arduino mega|AT2560|1|-|
-|2|LCD display screen|-|16x2|1|-|
+|2|IR Sensors|-|IR obstacle avoider sensor|1|-|
 |3|Breadboard|-|-|1|-|
-|4|Potentiometer|-|10k ohm|1|-|
+|4|LED lights|-|Blinking led lights|4|-|
 |5|Connecting wires|-|-|-|-|
-|6|Resistor|-|10k ohm|-|-|
+
 
 
 
