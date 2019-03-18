@@ -42,6 +42,7 @@
 
 ## CIRCUIT DIAGRAM
 
+![](https://user-images.githubusercontent.com/47138423/54539000-56791a80-49bb-11e9-8ae1-1c76603c2ac7.png)
 
 # **SUBSYSTEM 3**:**PROCESSING UNIT**
 
