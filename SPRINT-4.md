@@ -5,7 +5,7 @@
 
 ## INTERACTION ASPECT DETAILS
 
-   First it will display a message "welcome please enter coin".Once user enters the coin, it displays a message "select level", after selecting the level i.e. game difficulty, game will start,then it will display the score of the player.When the game stops it will display a message "Game over" and total score of player.
+   This subsystem contains data interaction with subsystem 3, since the score has to be displayed and the connections are made accordingly through breadboard to Arduino. Also it indicates the termination of the game.
 
 ## PROGRAM
    
@@ -41,5 +41,5 @@ void setup() {
     lcd.noDisplay();
 }
 
-## SUBSYSTEM PHOTO
+## IMAGE
 
