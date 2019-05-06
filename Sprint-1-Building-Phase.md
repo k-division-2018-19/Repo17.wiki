@@ -9,7 +9,7 @@
 ### Interaction Aspect Details
 
 The subsystem is made according to the idea that when the coin is entered,the IR sensor is just above to detect the coin.
-Here the 3 pins of IR sensor(VCC,Output,GND) are directly connected to arduino.
+There is data interaction when the coin is detected and the message is transferred to all other subsystems through arduino.
 
 ### Program
 
