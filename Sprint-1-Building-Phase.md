@@ -8,7 +8,7 @@
 
 ### Interaction Aspect Details
 
-
+IR sensor is used to detect the coin.
 
 ### Program
 
