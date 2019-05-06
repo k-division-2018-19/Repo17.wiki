@@ -9,7 +9,7 @@
 ### Interaction Aspect Details
 
 The subsystem is made according to the idea that when the coin is entered,the IR sensor is just above to detect the coin.
-There is data interaction when the coin is detected and the message is transferred to subsystem 2 i.e.activation of the game.
+There is data interaction when the coin is detected and the message is transferred to subsystem 2 to activate the game.
 
 ### Program
 
