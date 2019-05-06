@@ -24,7 +24,7 @@ void setup() {
   lcd.begin(16, 2);
 }
 
- void start(){
+ void terminate(){
 
     lcd.print("Game Over!");
 
