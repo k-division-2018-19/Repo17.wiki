@@ -1,6 +1,6 @@
 ### Subsystem Name
 
-### **Input Unit**
+  Input Unit
 
 ### Fabrication Unit
 
