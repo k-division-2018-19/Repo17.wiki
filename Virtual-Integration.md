@@ -8,3 +8,15 @@
 
 ## Bill of material
 
+|SI.No.|Part name|Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed|
+|------|---------|--------------------------------------|----------------------|-----------------|------------------------------|
+|1|High density foam|-|-|1|Cutting and Bending|
+|2|Acrylic sheet(4mm)|-|-|-|Cutting and bending|
+|3|L clamps|-|mm|10|-|
+|4|Bolts|-|-|-|-|-|
+|5|Hinges|-|-|-|-|
+|6|Washers|-|-|1|-|
+|7|Jumper wires |-|-|1|-|
+|8|High Density Foam |-|-|1|-|
+|9|single stranded wire |-|-|-|-|
+|10|string tube |-|-|-|-|
