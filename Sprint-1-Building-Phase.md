@@ -13,6 +13,20 @@ Here the 3 pins of IR sensor(VCC,Output,GND) are directly connected to arduino.
 
 ### Program
 
-### 
+void setup() {
+  
+  pinMode(7,INPUT);
 
-### Built Subsystem Photo
+}
+
+void loop() {
+  
+  int IR_state=digitalRead(7);
+
+  if(IR_state == LOW)
+{
+
+          start();
+}
+ 
+### Image
