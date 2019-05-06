@@ -16,14 +16,20 @@
 
 |SI.No.|Part name|Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |------|---------|--------------------------------------|----------------------|-----------------|------------------------------|
-|1|High density foam|-|-|1|Cutting and Bending|
-|2|Acrylic sheet(4mm)|-|-|-|Cutting and bending|
-|3|L clamps|-|0.5 inch|8|-|
-|4|Nuts|-|4mm|20|-|
-|5|Bolts|-|-|-|20|-|
-|6|Hinges|-|-|2|-|
-|7|Washers|-|-|20|-|
-|8|Jumper wires |-|-|15|-|
-|9|High Density Foam |-|-|1|-|
-|10|single stranded wire |-|-|10|-|
-|11|string tube |-|-|1|-|
+
+|1|Micro controller|arduino mega 2560|AT 2560|1|-|
+|2|Push Buttons|Momentary push buttons|To choose for the difficulty level|3|soldering|
+|3|Resistors|-|-|4|soldering|
+|4|LCD screen|-|to display messages,scores|1|soldering|
+|5|Led Bulbs|Red and green|to indicate activation and end of game|2|soldering|
+|6|High density foam|foam|20*20(cm*cm)|1|Cutting and Bending|
+|7|Acrylic sheet(4mm)|-|-|-|Cutting and bending|
+|8|L clamps|-|0.5 inch|8|-|
+|9|Nuts|-|4mm|20|-|
+|10|Bolts|-|-|-|20|-|
+|11|Hinges|-|-|2|-|
+|12|Washers|-|10mm|20|-|
+|13|Jumper wires |-|To connect inputs and output|15|-|
+|14|High Density Foam |-|-|1|-|
+|15|single stranded wire |-|for extensions|10|soldering|
+|16|string tube |-|-|1|-|
