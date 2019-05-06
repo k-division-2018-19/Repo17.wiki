@@ -1,5 +1,7 @@
 ## Image of assembly of entire system
 
+![Screenshot (22)](https://user-images.githubusercontent.com/47136873/57209281-95a80d00-6ff5-11e9-83d9-5463bc5ba302.png)
+
 ## Flow chart of entire system
 
 ![Screenshot (90)](https://user-images.githubusercontent.com/47111298/57208265-925e5280-6ff0-11e9-8bb6-4a3a4cd355b4.png)
