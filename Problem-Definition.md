@@ -16,7 +16,7 @@
 |2.What age group of people is targeted?|Children(age group between 12 to 15 years) are targeted user.|objective|
 |3.Should the machine be portable or stationary?|The machine should be portable|objective|
 |4.What type of game machine do you want?|Robotic game machine|objective|
-|5.How many players should play this game at a time?|Game should be multiplayer based.|objective|
+|5.How many players should play this game at a time?|Game should be singleplayer based.|objective|
 |6.How much does it cost?|It should be less than Rs.4000|constraint|
 |7.What can be the approximate weight of the game machine?|It should be around 9 or 10 kg.|constraint| 
 |8.What can be the size of the game machine?|Around 1.5x1.5x1.5 m|constraint|
@@ -33,7 +33,7 @@
 |:-------------------------------|:-----------| 
 |1. Game machine should not be heavy.|Its weight should be less than 9 kg.|
 |2. The machine should be affordable.|Cost of machine should be less than Rs. 4000.|
-|3. The game should be multiplayer based.|It should be played by 2 peoples.|
+|3. The game should be multiplayer based.|It should be played by 1 player.|
 
 
 ## Identify client’s objectives:-
@@ -42,7 +42,7 @@
 |:-----|:---------|
 |01|Game machine should be safe.|
 |02|Machine should be easy to use and should be user-friendly.|
-|03|Game should be multiplayer based.|
+|03|Game should be singleplayer based.|
 |04|Game machine should be portable.|
 
 ## Prioritize the identified design objectives
@@ -53,14 +53,14 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |:---------|:-----|:------------|:----------|:-------|:----|
 |safety|***|1|1|1|3|
 |user friendly|0|***|1|1|2|
-|multiplayer| 0|0 |***|1|1|
+|singleplayer| 0|0 |***|1|1|
 |Portable|0|0|0|***|0|
 
 
 ### Rank the objectives in order of decreasing value of importance and the list is-- 
 1. Safety	
 2. User friendly
-3. Multi player
+3. single player
 4. Portable
 
 
@@ -71,7 +71,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem version 1.1|
 |:-----------------:| 
-|Design a game machine which is safe for public and user friendly. Game should be played by 2 players and the machine should be portable.|
+|Design a game machine which is safe for public and user friendly. Game should be played by 1 players and the machine should be portable.|
 
 
 ## Identify constraints
@@ -87,7 +87,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem definition version  1.2|
 |:-----------------------------:|
-|Design a game machine which is safe for public and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 9 kilogram and size of the machine should be less than 1.5x1.5x1.5 cm and the game should be handled manually.|
+|Design a game machine which is safe for public and user friendly.Game should be played by 1 player and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should  weigh less than 9 kilogram and size of the machine should be less than 1.5x1.5x1.5 cm and the game should be handled manually.|
 
 
 
@@ -103,8 +103,8 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problems definition version 1.3|
 |:-----------------------------:|
-|Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should weigh less than 5 kilogram and size of the machine should be less than 1.5x1.5x1.5 m. The game machine should get activated by coin. It should interact with players by giving indication of completion or beginning of game through a beep. It should allow user to select game difficulty as easy, medium, hard and it should display result or scores of players.|
+|Design a game machine which is safe for public, affordable and user friendly.Game should be played by 1 player and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should weigh less than 5 kilogram and size of the machine should be less than 1.5x1.5x1.5 m. The game machine should get activated by coin. It should interact with players by giving indication of completion or beginning of game through a beep. It should allow user to select game difficulty as easy, medium, hard and it should display result or scores of player.|
 
 ##  Problem Statement
-Design a game machine which is safe for public, affordable and user friendly.Game should be played by 2 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should weigh less than 5 kilogram and size of the machine should be less than 1.5x1.5x1.5 m. The game machine should get activated by coin. It should interact with players by giving indication of completion or beginning of game through a beep. It should allow user to select game difficulty as easy, medium, hard and it should display result or scores of players.
+Design a game machine which is safe for public, affordable and user friendly.Game should be played by 1 players and the machine should be portable. The cost of machine should be less than 4000 Rupees,it should weigh less than 5 kilogram and size of the machine should be less than 1.5x1.5x1.5 m. The game machine should get activated by coin. It should interact with players by giving indication of completion or beginning of game through a beep. It should allow user to select game difficulty as easy, medium, hard and it should display result or scores of player.
 
