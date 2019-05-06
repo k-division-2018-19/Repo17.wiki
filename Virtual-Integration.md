@@ -6,6 +6,10 @@
 
 ## Circuit diagram of entire system
 
+![Screenshot (93)](https://user-images.githubusercontent.com/47111298/57208741-fa159d00-6ff2-11e9-9bc3-f021450caacf.png)
+
+
+
 ## Bill of material
 
 |SI.No.|Part name|Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed|
