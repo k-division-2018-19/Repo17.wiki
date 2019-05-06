@@ -1,4 +1,4 @@
-# SPRINT 3: DISPLAYING UNIT
+# SPRINT 4: DISPLAYING UNIT
 ## FABRICATION PLAN
    
    We have used LCD 16x2 display for the displaying unit.
