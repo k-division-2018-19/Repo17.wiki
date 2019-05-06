@@ -8,7 +8,8 @@
 
 ### Interaction Aspect Details
 
-IR sensor is used to detect the coin.
+The subsystem is made according to the idea that when the coin is entered,the IR sensor is just above to detect the coin.
+Here the 3 pins of IR sensor(VCC,Output,GND) are directly connected to arduino.
 
 ### Program
 
