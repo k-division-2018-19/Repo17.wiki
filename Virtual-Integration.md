@@ -16,7 +16,6 @@
 
 |SI.No.|Part name|Material with which part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |------|---------|--------------------------------------|----------------------|-----------------|------------------------------|
-
 |1|Micro controller|arduino mega 2560|AT 2560|1|-|
 |2|Push Buttons|Momentary push buttons|To choose for the difficulty level|3|soldering|
 |3|Resistors|-|-|4|soldering|
@@ -33,3 +32,4 @@
 |14|High Density Foam |-|-|1|-|
 |15|single stranded wire |-|for extensions|10|soldering|
 |16|string tube |-|-|1|-|
+|17|potentiometer|-|for lcd display|1|soldering|
