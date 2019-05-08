@@ -21,7 +21,7 @@
 |3|Resistors|-|-|4|soldering|
 |4|LCD screen|-|to display messages,scores|1|soldering|
 |5|Led Bulbs|Red and green|to indicate activation and end of game|2|soldering|
-|6|High density foam|foam|-|1|Cutting and Bending|
+|6|High density foam|foam|30x30(cmxcm)|1|Cutting and Bending|
 |7|Acrylic sheet(4mm)|-|-|-|Cutting and bending|
 |8|L clamps|-|1 inch|8|-|
 |9|Nuts|-|M4(25 mm)|20|-|
@@ -29,7 +29,7 @@
 |11|Hinges|-|-|4|-|
 |12|Washers|-|M3,M4|20|-|
 |13|Jumper wires |-|To connect inputs and output|15|-|
-|14|High Density Foam |-|12 mm|(30*10)cm*cm|Cutting and Bending|
+|14|High Density Foam |-|12 mm|(30x10)cmxcm|Cutting and Bending|
 |15|single stranded wire |-|for extensions|10|soldering|
 |16|string tube |-|-|1.5 m|-|
 |17|potentiometer|-|for lcd display|1|soldering|
