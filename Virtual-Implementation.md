@@ -49,7 +49,7 @@
 # **SUBSYSTEM 3**:**PROCESSING UNIT**
 
 ## 3D MODEL
-![3D model](https://user-images.githubusercontent.com/47136873/54503250-627dc180-4954-11e9-89f4-bb0e31ede9c1.png)
+![Screenshot (25)](https://user-images.githubusercontent.com/47136873/57357860-9675a600-7191-11e9-9229-8159786f3ac3.png)
 
 
 ## BILL OF MATERIALS
