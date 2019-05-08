@@ -29,7 +29,7 @@
 |11|Hinges|-|-|4|-|
 |12|Washers|-|M3,M4|20|-|
 |13|Jumper wires |-|To connect inputs and output|15|-|
-|14|High Density Foam |-|12 mm|(30x10)cmxcm|Cutting and Bending|
+|14|High Density Foam |-|12 mm|30x10(cmxcm)|Cutting and Bending|
 |15|single stranded wire |-|for extensions|10|soldering|
 |16|string tube |-|-|1.5 m|-|
 |17|potentiometer|-|for lcd display|1|soldering|
