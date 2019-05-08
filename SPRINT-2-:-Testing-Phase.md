@@ -1,0 +1,1 @@
+**Functionality Test Report :** The push buttons and LEDs are connected to the arduino through breaboard and power was supplied to arduino through laptop/power bank. It was tested O.K.
