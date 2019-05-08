@@ -33,3 +33,4 @@
 |15|single stranded wire |-|for extensions|10|soldering|
 |16|string tube |-|-|1.5 m|-|
 |17|potentiometer|-|for lcd display|1|soldering|
+|18|LDR|-|for laser light detection|4|soldering|
