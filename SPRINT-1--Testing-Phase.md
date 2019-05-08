@@ -1,0 +1,1 @@
+**Functionality Test Report**: IR sensor was connected to arduino and power was supplied by laptop to arduino. It was tested O.K.
