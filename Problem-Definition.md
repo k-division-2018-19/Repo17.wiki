@@ -33,7 +33,7 @@
 |:-------------------------------|:-----------| 
 |1. Game machine should not be heavy.|Its weight should be less than 9 kg.|
 |2. The machine should be affordable.|Cost of machine should be less than Rs. 4000.|
-|3. The game should be multiplayer based.|It should be played by 1 player.|
+|3. The game should be single player based.|It should be played by 1 player.|
 
 
 ## Identify client’s objectives:-
@@ -42,7 +42,7 @@
 |:-----|:---------|
 |01|Game machine should be safe.|
 |02|Machine should be easy to use and should be user-friendly.|
-|03|Game should be singleplayer based.|
+|03|Game should be single player based.|
 |04|Game machine should be portable.|
 
 ## Prioritize the identified design objectives
@@ -71,7 +71,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem version 1.1|
 |:-----------------:| 
-|Design a game machine which is safe for public and user friendly. Game should be played by 1 players and the machine should be portable.|
+|Design a game machine which is safe for public and user friendly. Game should be played by 1 player and the machine should be portable.|
 
 
 ## Identify constraints
