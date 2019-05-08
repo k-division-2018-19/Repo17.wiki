@@ -34,3 +34,4 @@
 |16|string tube |-|-|1.5 m|-|
 |17|potentiometer|-|for lcd display|1|soldering|
 |18|LDR|-|for laser light detection|4|soldering|
+|19|servo motors|-|for target flips|4|-|
