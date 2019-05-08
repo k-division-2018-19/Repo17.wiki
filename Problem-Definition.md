@@ -18,7 +18,7 @@
 |4.What type of game machine do you want?|Robotic game machine|objective|
 |5.How many players should play this game at a time?|Game should be singleplayer based.|objective|
 |6.How much does it cost?|It should be less than Rs.4000|constraint|
-|7.What can be the approximate weight of the game machine?|It should be around 9 or 10 kg.|constraint| 
+|7.What can be the approximate weight of the game machine?|It should be less than 9 or 10 kg.|constraint| 
 |8.What can be the size of the game machine?|Around 1.5x1.5x1.5 m|constraint|
 |9.What could be the shape of machine?|It should be cuboidal.|constraint| 
 |10.How the game should be handled?(manually or automatically)|It should be handled manually.|constraint|
